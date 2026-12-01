@@ -73,6 +73,28 @@ Settings → Integrations → **Connect your AI** lists every connection: its na
 
 Paid accounts can also make up to 5 **tokens for other apps** in the same spot.
 
+## Known errors
+
+### Hermes: "OAuth flow expired. Return to Hermes and try again."
+
+You see this in your browser after you sign in and click **Allow**, when you connect from [Hermes Agent](https://hermes-agent.nousresearch.com/).
+
+This page comes from Hermes, not RSVP w/ me. Hermes stopped waiting before your sign-in got back to it. Nothing was connected and nothing was shared.
+
+To fix it:
+
+1. Close the error page.
+2. In a new terminal window (not inside a running Hermes chat), run:
+   ```
+   hermes mcp login <name>
+   ```
+   `<name>` is what you called RSVP w/ me in your Hermes config. This waits up to 5 minutes for you. Adding the server from inside a chat only gives you about 30 seconds, which usually isn't enough.
+3. When the rsvpw.me page opens, sign in with Google and click **Allow** within those 5 minutes.
+4. If Hermes runs on a different computer than your browser (a server, or another machine on your network), follow Hermes's guide to [OAuth over SSH and remote hosts](https://hermes-agent.nousresearch.com/docs/guides/oauth-over-ssh) first. The sign-in has to get back to the computer Hermes is waiting on.
+5. To check that it worked, go to Settings → Integrations → **Connect your AI**. Hermes shows up in the list once it's connected.
+
+On a free account, each try that gets as far as **Allow** counts toward connecting 2 new apps an hour, so if it keeps failing, wait an hour before you try again. Still stuck? Email [rick@piepdx.com](mailto:rick@piepdx.com) with the time you tried.
+
 ## Send an event to your AI
 
 On any event, click **Invite**, then **Send to my agent**. It copies the event so you can paste it to your AI.

@@ -78,6 +78,9 @@ Start a new chat. That's it.
 **I got an email that a new app can see my account, and it wasn't me.**
 The email has a link to disconnect it. You can also go to Settings → Integrations → **Connect your AI** and click **Revoke**. More on [Connect your AI](connect-your-ai.md).
 
+**Hermes says "OAuth flow expired."**
+That page comes from Hermes, and it timed out waiting for your sign-in. See [Known errors](connect-your-ai.md#known-errors) for the steps.
+
 ### Everything else
 
 **Does it work outside Portland?**
