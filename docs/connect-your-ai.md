@@ -12,6 +12,8 @@ Look for the **Pro tip** cards on the River, event pages and My events. Until yo
 
 **Free:** connecting is free. Your AI can search events, look up an event and browse the tags.
 
+Searches follow your **IRL only** switch on the River: with it on, online events are left out and your AI is told so. Ask for "online events" or "in person only" in a chat to change that for one question, and the switch stays as it is.
+
 **Paid:** it can also see your plans and friends, and Like events for you. That means:
 
 - Events you've Liked or are Going to, and your past events
