@@ -46,7 +46,7 @@ The search box at the top finds people with an @handle, unless they've opted out
 
 ## Close friends (paid)
 
-Click **☆ Close friend** on a friend to see the events they're going to sooner. On My events, under **Events with friends**, an event a close friend is going to moves up when the same number of friends are going. And they come first in your weekly email's friends' picks. Only you see who you marked. Star them on their profile or on your friends page.
+Click **☆ Close friend** on a friend to see the events they're going to sooner. On My events, under **Events with friends**, an event a close friend is going to moves up when the same number of friends are going. It also gets a **★ Close friend** tag, and a ring around their face. And they come first in your weekly email's friends' picks. Only you see who you marked. Star them on their profile or on your friends page.
 
 ## Connect dots
 
