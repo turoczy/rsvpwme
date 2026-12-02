@@ -17,7 +17,7 @@ Invites, follow requests, and anything else that needs you. Click **Inbox** at t
 
 Notifications stick around for 90 days.
 
-Invites from friends also show up on My events, under **Your friends are going**. Your answer goes only to the friend who invited you. An invite disappears once the event is over.
+Invites from friends also show up on My events, under **Events with friends**. Your answer goes only to the friend who invited you. An invite disappears once the event is over.
 
 When nothing needs you: "All caught up. Nothing needs you right now."
 
