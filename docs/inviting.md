@@ -8,8 +8,10 @@ Find **Invite your friends** on My events or in Settings → Privacy & people. I
 
 - When someone joins through your link, we let you know so you can make them a friend. If you want. Every join is a follow request you approve.
 - On a free account, someone new who joins through your link doesn't count toward the 3 people either of you can follow.
-- Your link expires after 30 days. The panel shows the date.
-- Up to 20 people can join through it a day. After that it reopens at midnight.
+- Your link doesn't expire. It works until you pause it or get a fresh one.
+- Up to 100 people can join through it a day. After that it reopens at midnight.
+
+**Your QR code:** **My QR code** in the same panel shows your link as a code anyone can scan with their phone camera. On a phone, it's also the QR button at the top of every page, next to your picture. Scanning it asks them to follow you. The middle shows your photo if strangers can see it on your profile, or a plain circle if you're anonymous. **Reset my code** gives you a fresh link, and every printed or shared copy of the old code stops working. If you scan your own code, you see your profile the way a stranger does.
 - **Pause** stops joins for now (**Resume** opens it back up). **Get a fresh link** makes a new one, and the old one stops working.
 - Everyone who joined through your link shows up under **Friends you brought in**. **Remove** ends that friendship.
 
