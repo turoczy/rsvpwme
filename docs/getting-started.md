@@ -46,7 +46,7 @@ Holidays show up in the River as a date to note. You can Like or share one, but 
 
 Your own page. Only you see it.
 
-- **Events with friends**: what your friends are going to, this week and later. The ones you're Going to come first, then the ones you Liked, then the ones the most friends are going to. **More →** opens the full list ([rsvpw.me/me/friends-going](https://rsvpw.me/me/friends-going)).
+- **Events with friends**: what your friends are going to, this week and later. A friend who has changed **Who sees my Likes** or **Who sees when I'm Going** may not show. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going). The ones you're Going to come first, then the ones you Liked, then the ones the most friends are going to. **More →** opens the full list ([rsvpw.me/me/friends-going](https://rsvpw.me/me/friends-going)).
 - **This week — just you so far** and **Later: just you so far**: the events you Liked or are Going to that no friend is going to yet. The Later list has a **Show** switch: All, Going or Liked. **Past events →** opens the ones that are over.
 - In the sidebar: **Invite your friends**, a **Pro tip** for setting up your AI (until you've [connected one](connect-your-ai.md)), the **Follow up to 3 people** card on a free account (its circles show who's using your 3 spots), **Your Top 8 friends**, and **Calendar feed**. Paid accounts also get **Add events from anywhere** ([Adding events](adding-events.md)).
 

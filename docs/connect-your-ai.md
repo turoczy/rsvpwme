@@ -18,7 +18,7 @@ Searches follow your **IRL only** switch on the River: with it on, online events
 
 - Events you've Liked or are Going to, and your past events
 - Who you follow (people and tags)
-- Which friends are going, for any dates you name ("Is my friend Stephen going to anything on Friday?")
+- Which friends are going, for any dates you name ("Is my friend Stephen going to anything on Friday?"). It sees only what each friend lets you see. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
 - Which friends you most often say you're Going to the same events with
 - Your Inbox: invites, follow requests, notifications and introductions from friends who think you should meet someone (it can read them, not send them)
 - Like and un-Like events for you. The Allow page says so when the app asks for it. We tell your AI to Like only when you ask.

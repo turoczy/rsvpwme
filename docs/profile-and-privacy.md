@@ -14,9 +14,9 @@ Here's what that looks like. Say you're paid, Private, and you're @yourhandle. A
 Some things still show, like your name on invites and events you share. See [What still shows](#what-still-shows) below.
 
 **Anonymous** (free)
-Lurk mode. Nobody can find you. Only mutual friends, and people you follow or ask to follow, see your name. Anything you do while anonymous stays hidden. Even if you switch back later.
+Lurk mode. Nobody can find you. Only mutual friends, and people you follow or ask to follow, see your name. All of your Likes and Going are hidden, including the ones you made before you turned Anonymous on.
 
-Your profile reads as "not found" to anyone who isn't a mutual friend. Mutual friends see your name and @handle, but not what you're up to. And anything you Like or mark Going stays hidden. It doesn't even show up in the counts.
+Your profile reads as "not found" to anyone who isn't a mutual friend. Mutual friends see your name and @handle, but not what you're up to. Your Likes and Going are hidden, and they don't even show up in the counts.
 
 Switching to Anonymous also:
 
@@ -24,6 +24,8 @@ Switching to Anonymous also:
 - withdraws the follow requests you've sent,
 - turns off your invite link,
 - and gives your calendar feed a new address.
+
+When you switch Anonymous off, your Likes and Going become visible to whoever your two settings allow (see [Who sees my Likes and Going](#who-sees-my-likes-and-going)). That includes the ones from while you were Anonymous. We warn you before you leave Anonymous.
 
 One thing it can't do: pull back emails that already went out, or copies people already saved (a synced calendar, say).
 
@@ -48,11 +50,40 @@ Who sees them: on a Public page, anyone. On a Private page, you and the follower
 
 ## Who can see what I'm going to?
 
-On a free account, your friends can see your name next to events you Like or mark Going. (Remember, you're friends when you mutually follow one another.) Everyone else sees only the counts. Not who you are.
+On a free account, your friends can see your name next to events you Like or mark Going. (Remember, you're friends when you mutually follow one another.) Everyone else sees only the counts. Not who you are. (That's the default. You can narrow it. See [Who sees my Likes and Going](#who-sees-my-likes-and-going).)
 
 Paid accounts with an @handle are different. If you're Public, anyone can see your name and photo on the event. If you're Private, the followers you've approved can see your name too.
 
 Anonymous? Nobody sees it. Not even friends.
+
+## Who sees my Likes and Going
+
+Two settings in Settings → Privacy & people decide who sees your activity:
+
+- **Who sees my Likes**
+- **Who sees when I'm Going**
+
+Each one has three choices: **Friends**, **Close friends** or **Just me**. Both start on **Friends**, which is how things already worked. If you never touch them, nothing changes.
+
+They're free for everyone. **Close friends** only shows up if you have a close-friends list, and that's paid. Free accounts pick between Friends and Just me.
+
+If you want:
+
+- **Only friends to see my Likes, and nobody to see where I'm going:** set Likes to Friends and Going to Just me.
+- **Friends to see both:** leave both on Friends.
+- **Only my close friends to see where I'm going:** set Going to Close friends.
+
+**It applies to everything.** Past and upcoming. Every Like and every Going you've ever made, including old events and RSVPs you made earlier for upcoming ones. Your content is either visible or it isn't. Change a setting and it hides or reveals right away. Loosen one, say from Just me to Friends, and what was hidden shows up again. The settings page tells you so.
+
+That covers friend counts like "3 friends going," **Events with friends**, the faces on an event page, the Likes, Going and Past tabs on your profile, the weekly email, the Inbox, and what a connected AI can see about your friends. Counts that include you follow the same rule.
+
+**You always see your own.** Your Likes and Going never change on your own pages.
+
+**The Close friends trade-off.** Your close-friends list is private. The people on it don't know they're on it. If you show your Going to Close friends only, anyone who can see it can tell they're on your list.
+
+**If you lose your list.** Say you pick Close friends, and later your list goes away (your plan lapses, or you empty it). Close friends then works like Just me until you change it. Nothing reveals on its own.
+
+**What can't be unseen.** Weekly emails already sent, and pages someone already looked at, stay seen. A change only affects what people see from now on.
 
 ## The one thing anonymous doesn't hide
 

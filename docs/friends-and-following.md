@@ -41,12 +41,12 @@ The search box at the top finds people with an @handle, unless they've opted out
 
 - **Your Top 8 friends** on My events shows round photos of your friends, four across in two rows, with first names under them. Most active first (the most Likes and Going over the last 90 days).
 - **All friends** ([rsvpw.me/me/friends](https://rsvpw.me/me/friends)) lists everyone.
-- Click a friend to see what they're going to. That works even when they're on a free account with no @handle: you get a private page for them that only you can open.
+- Click a friend to see what they're going to. That works even when they're on a free account with no @handle: you get a private page for them that only you can open. You see their Likes and Going unless they've changed **Who sees my Likes** or **Who sees when I'm Going**. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
 - Your friends are also listed in Settings → Privacy & people, each with a **Block**. Block anyone to end it. They won't be told.
 
 ## Close friends (paid)
 
-Click **☆ Close friend** on a friend to see the events they're going to sooner. On My events, under **Events with friends**, an event a close friend is going to moves up when the same number of friends are going. It also gets a **★ Close friend** tag, and a ring around their face. And they come first in your weekly email's friends' picks. Only you see who you marked. Star them on their profile or on your friends page.
+Click **☆ Close friend** on a friend to see the events they're going to sooner. On My events, under **Events with friends**, an event a close friend is going to moves up when the same number of friends are going. It also gets a **★ Close friend** tag, and a ring around their face. And they come first in your weekly email's friends' picks. Only you see who you marked. Star them on their profile or on your friends page. One catch: if a friend shows their Going to Close friends only, anyone who can see it can tell they're on that friend's list. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
 
 ## Connect dots
 

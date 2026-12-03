@@ -15,6 +15,8 @@ Invites, follow requests, and anything else that needs you. Click **Inbox** at t
   - "Stephen joined through your invite link," with **Review request** if you haven't answered yet.
   - "Stephen used your invite and is going to Tuesday Trivia."
 
+What a friend is going to shows only if their **Who sees when I'm Going** setting allows you. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
+
 Notifications stick around for 90 days.
 
 Invites from friends also show up on My events, under **Events with friends**. Your answer goes only to the friend who invited you. An invite disappears once the event is over.
@@ -29,6 +31,8 @@ A short note on Sunday night: your week ahead (Monday through Sunday), plus what
 - Your friends' picks: things your friends are going to this week that you haven't Liked or said you're Going to yet. On a paid account, also the ones they Liked, and your close friends' picks come first.
 - Events you're Going to this week, and events you Liked, with which friends are coming along.
 - Events you added that are coming up, if you've added any.
+
+Your friends' picks, and which friends are coming along, follow each friend's **Who sees my Likes** and **Who sees when I'm Going** settings. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going). An email already sent can't be changed.
 
 Each section shows up to 3 events, then a link to the rest on the site. Nothing on your list this week? It still comes, and says your week is wide open.
 
