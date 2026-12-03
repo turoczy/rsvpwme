@@ -67,6 +67,10 @@ Each one has three choices: **Friends**, **Close friends** or **Just me**. Both 
 
 They're free for everyone. **Close friends** only shows up if you have a close-friends list, and that's paid. Free accounts pick between Friends and Just me.
 
+**Public accounts.** If your account is Public, **Friends** here means anyone who can see your profile. The settings page says so.
+
+**Going comes with a Like.** Marking Going (or checking in) also Likes the event. That Like follows **Who sees my Likes**, not your Going setting. So people can see you Liked it, even when they can't see you're going.
+
 If you want:
 
 - **Only friends to see my Likes, and nobody to see where I'm going:** set Likes to Friends and Going to Just me.
