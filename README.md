@@ -50,6 +50,6 @@ Moved to Antigravity CLI? Google's [migration guide](https://antigravity.google/
 
 ## Help
 
-Questions, or trouble connecting? Email [rick@piepdx.com](mailto:rick@piepdx.com).
+Questions, or trouble connecting? Email [support@rsvpw.me](mailto:support@rsvpw.me).
 
 [Privacy](https://rsvpw.me/privacy) · [Terms](https://rsvpw.me/terms)

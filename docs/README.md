@@ -13,4 +13,4 @@ How to use [RSVP w/ me](https://rsvpw.me): every event you care about, in one pl
 9. [Free vs paid](free-vs-paid.md): what $9.99, one time, gets you
 10. [Help, privacy and terms](help.md): quick answers to the questions folks actually ask
 
-Questions? Email [rick@piepdx.com](mailto:rick@piepdx.com). Found a bug, or an event that's missing? Use [Tell us](https://rsvpw.me/tell-us) on the site.
+Questions? Email [support@rsvpw.me](mailto:support@rsvpw.me). Found a bug, or an event that's missing? Use [Tell us](https://rsvpw.me/tell-us) on the site.

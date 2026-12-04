@@ -95,7 +95,7 @@ To fix it:
 4. If Hermes runs on a different computer than your browser (a server, or another machine on your network), follow Hermes's guide to [OAuth over SSH and remote hosts](https://hermes-agent.nousresearch.com/docs/guides/oauth-over-ssh) first. The sign-in has to get back to the computer Hermes is waiting on.
 5. To check that it worked, go to Settings → Integrations → **Connect your AI**. Hermes shows up in the list once it's connected.
 
-On a free account, each try that gets as far as **Allow** counts toward connecting 2 new apps an hour, so if it keeps failing, wait an hour before you try again. Still stuck? Email [rick@piepdx.com](mailto:rick@piepdx.com) with the time you tried.
+On a free account, each try that gets as far as **Allow** counts toward connecting 2 new apps an hour, so if it keeps failing, wait an hour before you try again. Still stuck? Email [support@rsvpw.me](mailto:support@rsvpw.me) with the time you tried.
 
 ## Send an event to your AI
 

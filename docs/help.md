@@ -2,7 +2,7 @@
 
 ## Questions or trouble?
 
-Email [rick@piepdx.com](mailto:rick@piepdx.com).
+Email [support@rsvpw.me](mailto:support@rsvpw.me).
 
 RSVP w/ me is in beta. It works, but we're still building it. So you may run into a bug or two. If something looks off, or an event is missing, you can also use [Tell us](https://rsvpw.me/tell-us) on the site.
 
@@ -29,7 +29,7 @@ No. RSVP w/ me will never ask for your Google password. Some event links open on
 Settings → Account → **Sign out everywhere**. It signs you out on every browser and device, including the one you're on, gives the weekly email a new unsubscribe link, gives your calendar feed a new address, and stops notifications on every device. (If you use the feed, re-add the new address to your calendar app.)
 
 **How do I delete my account?**
-Go to Settings and use **Delete account**, in the Danger zone at the bottom. You'll type DELETE to confirm. You can delete your account any time, and it can't be undone. Want your data first? **Download my data** is in Settings → Account. If you'd rather we delete it for you, email rick@piepdx.com.
+Go to Settings and use **Delete account**, in the Danger zone at the bottom. You'll type DELETE to confirm. You can delete your account any time, and it can't be undone. Want your data first? **Download my data** is in Settings → Account. If you'd rather we delete it for you, email support@rsvpw.me.
 
 ### Email
 
