@@ -96,7 +96,7 @@ That covers friend counts like "3 friends going," **Events with friends**, the f
 
 **You always see your own.** Your Likes and Going never change on your own pages.
 
-**The Close friends trade-off.** Your close-friends list is private. The people on it don't know they're on it. If you show your Going to Close friends only, anyone who can see it can tell they're on your list.
+**The Close friends trade-off.** Only you see the list. If you use Close friends for who sees your Likes or Going, the people on it can tell.
 
 **If you lose your list.** Say you pick Close friends, and later your list goes away (your plan lapses, or you empty it). Close friends then works like Just me until you change it. Nothing reveals on its own.
 
