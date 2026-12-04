@@ -76,9 +76,9 @@ Two settings in Settings → Privacy & people decide who sees your activity:
 - **Who sees my Likes**
 - **Who sees when I'm Going**
 
-Each one has three choices: **Friends**, **Close friends** or **Just me**. Both start on **Friends**, which is how things already worked. If you never touch them, nothing changes.
+Each one has three choices: **Friends**, **Close friends**, or **Just me**. Both start on **Friends**, which is how things already worked. If you never touch them, nothing changes.
 
-They're free for everyone. **Close friends** only shows up if you have a close-friends list, and that's paid. Free accounts pick between Friends and Just me.
+They're free for everyone. **Close friends** only shows up if you have a close-friends list, and that's paid. Free accounts pick between Friends and Just me. If your paid plan ends, a **Close friends** setting works like **Just me** until you're paid again.
 
 **Public accounts.** If your account is Public, **Friends** here means anyone who can see your profile. The settings page says so.
 
