@@ -65,6 +65,7 @@ Names work the same way as the Going list:
 - Friends and Public accounts are named.
 - A Private account you're not approved to follow shows only as **+N others**.
 - Each person's **Who sees my Likes** setting still applies. If they picked Just me or Close friends (and you're not on the list), or they're Anonymous, they're hidden.
+- If you're Anonymous, your own Like shows to you as **You**, "Your like — not shown publicly." Nobody else sees it.
 
 Seeing the names is part of the paid plan. On a free account, or signed out, you see the count and a link to the paid plans.
 
