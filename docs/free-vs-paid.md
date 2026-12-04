@@ -15,6 +15,7 @@ The paid plan is called **Attendee**. It's $9.99 + tax, one time. Pay once. That
 | Invite friends to events | ✓ | ✓ |
 | Follow event tags | | ✓ |
 | Close friends | | ✓ |
+| See who Liked an event (**Who liked**) | The count | ✓ Names |
 | Choose who sees your Likes and Going | Friends or Just me | Also Close friends |
 | Connect dots: introduce two of your friends | Get introduced (and turn it off) | ✓ |
 | Private calendar feed | | ✓ |

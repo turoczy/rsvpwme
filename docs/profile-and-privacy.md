@@ -56,6 +56,18 @@ Paid accounts with an @handle are different. If you're Public, anyone can see yo
 
 Anonymous? Nobody sees it. Not even friends.
 
+## Who liked
+
+An event page has a **Who liked** block under **Who's going**. It lists the people who Liked the event.
+
+Names work the same way as the Going list:
+
+- Friends and Public accounts are named.
+- A Private account you're not approved to follow shows only as **+N others**.
+- Each person's **Who sees my Likes** setting still applies. If they picked Just me or Close friends (and you're not on the list), or they're Anonymous, they're hidden.
+
+Seeing the names is part of the paid plan. On a free account, or signed out, you see the count and a link to the paid plans.
+
 ## Who sees my Likes and Going
 
 Two settings in Settings → Privacy & people decide who sees your activity:
@@ -79,7 +91,7 @@ If you want:
 
 **It applies to everything.** Past and upcoming. Every Like and every Going you've ever made, including old events and RSVPs you made earlier for upcoming ones. Your content is either visible or it isn't. Change a setting and it hides or reveals right away. Loosen one, say from Just me to Friends, and what was hidden shows up again. The settings page tells you so.
 
-That covers friend counts like "3 friends going," **Events with friends**, the faces on an event page, the Likes, Going and Past tabs on your profile, the weekly email, the Inbox, and what a connected AI can see about your friends. Counts that include you follow the same rule.
+That covers friend counts like "3 friends going," **Events with friends**, the faces on an event page, **Who liked**, the Likes, Going and Past tabs on your profile, the weekly email, the Inbox, and what a connected AI can see about your friends. Counts that include you follow the same rule.
 
 **You always see your own.** Your Likes and Going never change on your own pages.
 

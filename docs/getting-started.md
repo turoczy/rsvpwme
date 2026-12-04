@@ -38,6 +38,8 @@ Here's how that plays out. You spot a Thursday happy hour that might work. Like 
 
 Going also Likes the event, so on its page the button reads **✓ Going · Liked**. Say Going and you get a little celebration: a burst of confetti and a line naming the friends who are going too. Nobody yet? It says "Don't go it alone! Invite some friends." Not a confetti person? Check **Reduce motion** in Settings → Account to skip confetti and other animations.
 
+On an event's page, **Who's going** shows who's going. Right under it, **Who liked** shows who Liked it. Naming the people is part of the paid plan. Free and signed-out visitors see the count and a link to the paid plans. See [Who liked](profile-and-privacy.md#who-liked).
+
 Holidays show up in the River as a date to note. You can Like or share one, but there's no Going button.
 
 **Private event** on an event means its source page is private, like a private Luma event. We show what the source page shares, with a link to it for the rest.
