@@ -24,6 +24,8 @@ The top of the page has three links once you're signed in:
 
 There's a search box at the top too. It looks through events, venues, topics and people, so "happy hour," a venue name or a friend's name all work. Missing an event? [Tell us](https://rsvpw.me/tell-us).
 
+Want to narrow things down by topic? Click a tag on any event. Signed out, you can look at one tag at a time. Sign in to combine them, like AI and startups together.
+
 **Settings** is behind your picture in the top corner. If that opens your profile, click **⚙️ Settings** there.
 
 ## Like and Going
