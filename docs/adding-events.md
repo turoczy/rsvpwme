@@ -10,6 +10,8 @@ At the top of **My events**, paste any event link (Luma, Meetup, Eventbrite, Par
 
 Say a friend texts you a Meetup link for a Thursday night meetup that isn't on the River. Paste it, click **Add**, and you land on **Check the details**: what we pulled from the page, every field editable. Fix anything that's off (a wonky title, a missing start time) and click **Add to RSVP w/ me**.
 
+Under **Venue**, you may see a line that says "Address from the page," followed by the street address. It's read-only, and it's saved with the event. It's what the Maps link and the calendar file use for the location. If you only touch up the venue's wording (say, "900 Main Street" to "900 Main St, Oregon City, OR"), we keep that address. If you type a different place, we drop the page's address, since it belonged to the old place. When a page names the venue by just its street, like Meetup's "900 Main Street," the venue comes in with its town: "900 Main Street, Oregon City, OR."
+
 - Adding an event Likes it for you, so it lands on your list.
 - Events you add are public on RSVP w/ me. They show up for everyone, like any other listing. Your name isn't shown publicly as the person who added it.
 - One event at a time. Paste a page that lists several events and we'll say "That page has several events. Paste a link to just one of them."
