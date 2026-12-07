@@ -27,8 +27,8 @@ When nothing needs you: "All caught up. Nothing needs you right now."
 
 A short note on Sunday night: your week ahead (Monday through Sunday), plus what your friends are going to. The subject starts with the week, like "Week of Nov 30, 2026". It holds:
 
-- What's waiting in your Inbox, if anything: a count of follow requests, of followers you haven't followed back yet, and of introductions from friends. Just counts. No names.
-- Your friends' picks: things your friends are going to this week that you haven't Liked or said you're Going to yet. On a paid account, also the ones they Liked, and your close friends' picks come first.
+- What's waiting in your Inbox, if anything: one line, "You have 3 unread messages in your inbox." The number is the same one on the Inbox button on the site (follow requests, unread notifications, invites waiting on your answer, and introductions). Tap "unread messages" to go to your Inbox. Just the count. No names.
+- Your friends' picks: things your friends are going to this week that you haven't Liked or said you're Going to yet. On a paid account, also the ones they Liked. Going comes first, then Likes, and close friends come ahead of other friends in each. Going shows a **✓ Going** label. A Like shows **♡ Liked**.
 - Events you're Going to this week, and events you Liked, with which friends are coming along.
 - Events you added that are coming up, if you've added any.
 
