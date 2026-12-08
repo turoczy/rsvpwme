@@ -10,7 +10,7 @@ Look for the **Pro tip** cards on the River, event pages and My events. Until yo
 
 ## What it can do
 
-**Free:** connecting is free. Your AI can search events, look up an event and browse the tags. It can also answer **Still going?** for you the day before something you're going to (Still going or Can't make it), when the connection allows Liking. Can't make it takes Going off and keeps the Like.
+**Free:** connecting is free. Your AI can search events, look up an event and browse the tags. It can also answer **Still going?** for you the day before something you're going to (Still going or Can't make it), but only on a connection made after this was added, and only if the Allow page listed it. Older connections can't answer it. Disconnect and reconnect the app to allow it. Can't make it takes Going off and keeps the Like. The question closes when the event's day arrives.
 
 We tell your AI that Going means you plan to be there. If you're not sure you'll make it, it suggests a Like instead.
 

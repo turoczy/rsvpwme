@@ -42,7 +42,7 @@ Here's how that plays out. You spot a Thursday happy hour that might work. Like 
 
 Going also Likes the event, so on its page the button reads **✓ Going · Liked**. Say Going and you get a little celebration: a burst of confetti and a line naming the friends who are going too. Nobody yet? It says "Don't go it alone! Invite some friends." Not a confetti person? Check **Reduce motion** in Settings → Account to skip confetti and other animations.
 
-**Still going?** The day before something you're Going to, at 10:30AM your time, your Inbox asks. Two buttons: **Still going** or **Can't make it**. Can't make it takes Going off. The Like stays. Most people who miss an event just forgot, so this is the easy, honest way out. The same day you get one email with the same two buttons for everything you're going to tomorrow. No sign-in needed to answer. Don't want the email? Uncheck **Reminder emails** in Settings → Calendar & email. The Inbox still asks.
+**Still going?** The day before something you're Going to, at 10:30AM your time, your Inbox asks. Two buttons: **Still going** or **Can't make it**. Can't make it takes Going off. The Like stays. Most people who miss an event just forgot, so this is the easy, honest way out. The same morning you get one email, never more than one a day, with the same two buttons for everything you're going to tomorrow. The question closes when the event's day arrives. No sign-in needed to answer. Don't want the email? Uncheck **Reminder emails** in Settings → Calendar & email. The Inbox still asks.
 
 Not sure you'll make it? Like it instead of Going. Your friends count on Going.
 
