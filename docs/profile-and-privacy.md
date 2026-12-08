@@ -94,6 +94,8 @@ If you want:
 
 That covers friend counts like "3 friends going," **Events with friends**, the faces on an event page, **Who liked**, the Likes, Going and Past tabs on your profile, the weekly email, the Inbox, and what a connected AI can see about your friends. Counts that include you follow the same rule.
 
+It also covers "can't make it now." On a paid account, when you take Going off something that hasn't started, the friend who invited you and your close friends who are also going get a quiet note in their Inbox. Only the ones who could see you were going. Set Going to Just me and nobody gets one. See [Your Inbox](inbox-and-weekly-email.md#the-inbox).
+
 **You always see your own.** Your Likes and Going never change on your own pages.
 
 **The Close friends trade-off.** Only you see the list. If you use Close friends for who sees your Likes or Going, the people on it can tell.

@@ -42,6 +42,10 @@ Here's how that plays out. You spot a Thursday happy hour that might work. Like 
 
 Going also Likes the event, so on its page the button reads **✓ Going · Liked**. Say Going and you get a little celebration: a burst of confetti and a line naming the friends who are going too. Nobody yet? It says "Don't go it alone! Invite some friends." Not a confetti person? Check **Reduce motion** in Settings → Account to skip confetti and other animations.
 
+**Still going?** The day before something you're Going to, your Inbox asks. Two buttons: **Still going** or **Can't make it**. Can't make it takes Going off. The Like stays. Most people who miss an event just forgot, so this is the easy, honest way out. The same day you get one email with the same two buttons for everything you're going to tomorrow. No sign-in needed to answer. Don't want the email? Uncheck **Reminder emails** in Settings → Calendar & email. The Inbox still asks.
+
+**When you can't make it.** On a paid account, if you take Going off something that hasn't started yet, a few people get a quiet note in their Inbox: "Sam can't make it to Tuesday Trivia now." That's the friend who invited you, and your close friends who are also going. Only people who could already see you were going. Nobody else, no counts, no scores. On a free account, nobody is told.
+
 On an event's page, **Who's going** shows who's going. Right under it, **Who liked** shows who Liked it. Naming the people is part of the paid plan. Free and signed-out visitors see the count and a link to the paid plans. See [Who liked](profile-and-privacy.md#who-liked).
 
 Holidays show up in the River as a date to note. You can Like or share one, but there's no Going button.

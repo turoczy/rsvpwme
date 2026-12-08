@@ -2,9 +2,10 @@
 
 ## The Inbox
 
-Invites, follow requests, and anything else that needs you. Click **Inbox** at the top of the page. When something's waiting on you, a number shows on its corner (1 to 9, then 9+) and, when you're not already on the Inbox, the button gets a magenta outline. It counts follow requests, invites and introductions waiting on an answer, plus unread notifications. Nothing waiting, no number and no outline. It has three tabs: All · Invites · Notifications.
+Invites, follow requests, and anything else that needs you. Click **Inbox** at the top of the page. When something's waiting on you, a number shows on its corner (1 to 9, then 9+) and, when you're not already on the Inbox, the button gets a magenta outline. It counts follow requests, invites, introductions and **Still going?** questions waiting on an answer, plus unread notifications. Nothing waiting, no number and no outline. It has three tabs: All · Invites · Notifications.
 
-- **All**: everything waiting on you (invites, follow requests and introductions).
+- **All**: everything waiting on you (Still going? questions, invites, follow requests and introductions).
+  - **Still going?** The day before something you're Going to, a card asks. Tap **Still going** or **Can't make it**. Can't make it takes Going off and keeps the Like. Every account gets these, free and paid. A card goes away once you answer, once you're not going any more, or once the event starts.
 - **Invites**: everything someone has asked of you, in one list:
   - **Event invites** from friends. Answer **I'm in**, **Maybe** or **Can't**. I'm in marks you Going. This tab also lists the invites you sent, with each friend's answer (or "No answer yet"). Only you see those. An **I'm in** shows only while that friend's Going is visible to you. If they later hide who sees their Going, it reads "No answer yet."
   - **Follow requests**: people who want to follow you. Approve or Decline. Someone who joined through your invite link also gets **Approve and follow back**. See [Friends and following](friends-and-following.md).
@@ -14,8 +15,9 @@ Invites, follow requests, and anything else that needs you. Click **Inbox** at t
   - "You and Stephen are now friends."
   - "Stephen joined through your invite link," with **Review request** if you haven't answered yet.
   - "Stephen used your invite and is going to Tuesday Trivia."
+  - "Stephen can't make it to Tuesday Trivia now." This comes from a friend on a paid account who took Going off something that hasn't started. You get it if you invited them, or if you're one of their close friends and you're going too. It goes away if they say Going again. Taking Going off and on again within an hour doesn't send another one.
 
-What a friend is going to shows only if their **Who sees when I'm Going** setting allows you. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
+What a friend is going to shows only if their **Who sees when I'm Going** setting allows you. The same goes for "can't make it now": if you couldn't see they were going, you don't get it. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
 
 Notifications stick around for 90 days.
 
@@ -27,7 +29,7 @@ When nothing needs you: "All caught up. Nothing needs you right now."
 
 A short note on Sunday night: your week ahead (Monday through Sunday), plus what your friends are going to. The subject starts with the week, like "Week of Nov 30, 2026". It holds:
 
-- What's waiting in your Inbox, if anything: one line, "You have 3 unread messages in your inbox." The number is the same one on the Inbox button on the site (follow requests, unread notifications, invites waiting on your answer, and introductions). Tap "unread messages" to go to your Inbox. Just the count. No names.
+- What's waiting in your Inbox, if anything: one line, "You have 3 unread messages in your inbox." The number is the same one on the Inbox button on the site (follow requests, unread notifications, invites waiting on your answer, introductions, and Still going? questions). Tap "unread messages" to go to your Inbox. Just the count. No names.
 - Your friends' picks: things your friends are going to this week that you haven't Liked or said you're Going to yet. On a paid account, also the ones they Liked. Going comes first, then Likes, and close friends come ahead of other friends in each. Going shows a **✓ Going** label. A Like shows **♡ Liked**.
 - Events you're Going to this week, and events you Liked, with which friends are coming along.
 - Events you added that are coming up, if you've added any.
@@ -44,18 +46,26 @@ RSVP w/ me will never ask for your Google password.
 
 ## Activity emails
 
-One more email setting: **Activity emails** sends you a note when someone creates an account from your invite, whether that's your invite link or an email invite. Something like "Stephen joined RSVP w/ me from your invite." That's the only one. No emails about events.
+One more email setting: **Activity emails** sends you a note when someone creates an account from your invite, whether that's your invite link or an email invite. Something like "Stephen joined RSVP w/ me from your invite." That's the only Activity email. No emails about events.
 
 It's on by default. Turn it off in Settings → Calendar & email, or with the link at the bottom of the email itself. That link turns off Activity emails only. Your weekly email keeps coming.
+
+## Reminder emails
+
+The day before something you're Going to, around 5pm Pacific, you get one email: "Still going tomorrow?" It lists everything you're going to tomorrow, each with **Still going** and **Can't make it**. One email a day, however many events. Every account gets it, free and paid.
+
+You don't need to sign in to answer. Each button opens a page on rsvpw.me with the question again. Tap your answer there. Can't make it takes Going off and keeps the Like. The buttons work only for you, only for that event, and only until it starts.
+
+It's on by default. Turn it off in Settings → Calendar & email (uncheck **Reminder emails**), or with the link at the bottom of the email. The question still shows up in your Inbox.
 
 ## Notifications
 
 On a paid account, RSVP w/ me can buzz your phone or computer. Two kinds, and only the ones you switch on:
 
-- **Friend invites.** When a friend invites you to something. Invites that come in overnight wait until 8am.
-- **Day-before reminders.** Around 5pm Pacific the day before anything you're Going to. One buzz, even on a busy day. (Likes don't count.)
+- **Friend invites.** When a friend invites you to something, or can't make it any more (the "can't make it now" note in your Inbox). Invites that come in overnight wait until 8am.
+- **Day-before reminders.** Around 5pm Pacific the day before anything you're Going to. One buzz, even on a busy day. (Likes don't count.) Tap it to open your Inbox, where you can answer **Still going** or **Can't make it**.
 
-We don't send between 10pm and 8am your time (your city's time zone, or Pacific if you haven't picked a city). An invite that lands overnight waits for 8am. A reminder that would land overnight just doesn't go out. A missed reminder beats a 2am one.
+We don't send between 10pm and 8am your time (your city's time zone, or Pacific if you haven't picked a city). An invite that lands overnight waits for 8am. A reminder, or a "can't make it now," that would land overnight just doesn't buzz. It's still in your Inbox. A missed buzz beats a 2am one.
 
 Anonymous accounts don't get friend invites, so on an Anonymous account it's reminders only.
 
