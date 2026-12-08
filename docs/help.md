@@ -42,7 +42,7 @@ Check your spam folder. Then add our sending address to your contacts, so it lan
 ### Notifications
 
 **Can RSVP w/ me buzz my phone?**
-On a paid account, yes: friend invites and day-before reminders (reminders only on an Anonymous account), not sent between 10pm and 8am your time. Settings → Calendar & email → Notifications, or **Turn on notifications** on your Inbox's Invites tab. On iPhone, sign in in Safari, then add RSVP w/ me to your Home Screen first. See [Notifications](inbox-and-weekly-email.md#notifications).
+On a paid account, yes: friend invites, drop-out alerts and day-before reminders (reminders only on an Anonymous account), not sent between 10:00PM and 8:00AM your time. Settings → Calendar & email → Notifications, or **Turn on notifications** on your Inbox's Invites tab. On iPhone, sign in in Safari, then add RSVP w/ me to your Home Screen first. See [Notifications](inbox-and-weekly-email.md#notifications).
 
 **A notification button said something I don't understand.**
 Every message and what to do about it is [here](inbox-and-weekly-email.md#what-the-buttons-might-say).

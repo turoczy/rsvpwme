@@ -10,7 +10,9 @@ Look for the **Pro tip** cards on the River, event pages and My events. Until yo
 
 ## What it can do
 
-**Free:** connecting is free. Your AI can search events, look up an event and browse the tags.
+**Free:** connecting is free. Your AI can search events, look up an event and browse the tags. It can also answer **Still going?** for you the day before something you're going to (Still going or Can't make it), when the connection allows Liking. Can't make it takes Going off and keeps the Like.
+
+We tell your AI that Going means you plan to be there. If you're not sure you'll make it, it suggests a Like instead.
 
 Searches follow your **IRL only** switch on the River: with it on, online events are left out and your AI is told so. Ask for "online events" or "in person only" in a chat to change that for one question, and the switch stays as it is.
 
@@ -20,7 +22,7 @@ Searches follow your **IRL only** switch on the River: with it on, online events
 - Who you follow (people and tags)
 - Which friends are going, for any dates you name ("Is my friend Stephen going to anything on Friday?"). It sees only what each friend lets you see. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
 - Which friends you most often say you're Going to the same events with
-- Your Inbox: invites, follow requests, notifications and introductions from friends who think you should meet someone (it can read them, not send them)
+- Your Inbox: invites, follow requests, notifications, introductions from friends who think you should meet someone, your **Still going?** questions, and drop-out alerts (it can read them, not send them)
 - Like and un-Like events for you. The Allow page says so when the app asks for it. We tell your AI to Like only when you ask.
 
 It can't change anything else.

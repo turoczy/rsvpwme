@@ -7,6 +7,8 @@ The paid plan is called **Attendee**. It's $9.99 + tax, one time. Pay once. That
 | | Free | Attendee (paid) |
 |---|---|---|
 | Browse events, Like, mark Going | ✓ | ✓ |
+| "Still going?" the day before, in your Inbox and by email | ✓ | ✓ |
+| Get alerts when friends drop out of events | | ✓ |
 | Profile | Private or Anonymous | Public, Private or Anonymous |
 | Your own @handle and public page | | ✓ |
 | Show up when people search for you | | ✓ (you can opt out) |
@@ -21,7 +23,7 @@ The paid plan is called **Attendee**. It's $9.99 + tax, one time. Pay once. That
 | Private calendar feed | | ✓ |
 | Add events to the site, one at a time | | ✓ |
 | Weekly email | Your week, plus what your friends are going to | Also what your friends Liked |
-| Notifications on your phone or computer | | Friend invites and day-before reminders |
+| Notifications on your phone or computer | | Friend invites, drop-out alerts, and day-before reminders |
 | Connect your AI | Search events. Keep 2 apps connected. | Also your plans and friends, and Liking. Keep up to 25 apps connected. |
 | Paid check by your name | | ✓ |
 

@@ -42,6 +42,14 @@ Here's how that plays out. You spot a Thursday happy hour that might work. Like 
 
 Going also Likes the event, so on its page the button reads **✓ Going · Liked**. Say Going and you get a little celebration: a burst of confetti and a line naming the friends who are going too. Nobody yet? It says "Don't go it alone! Invite some friends." Not a confetti person? Check **Reduce motion** in Settings → Account to skip confetti and other animations.
 
+**Still going?** The day before something you're Going to, at 10:30AM your time, your Inbox asks. Two buttons: **Still going** or **Can't make it**. Can't make it takes Going off. The Like stays. Most people who miss an event just forgot, so this is the easy, honest way out. The same day you get one email with the same two buttons for everything you're going to tomorrow. No sign-in needed to answer. Don't want the email? Uncheck **Reminder emails** in Settings → Calendar & email. The Inbox still asks.
+
+Not sure you'll make it? Like it instead of Going. Your friends count on Going.
+
+**Drop-out alerts.** When a friend takes Going off something you're both going to, you get a quiet note in your Inbox: "Sam can't make it to Tuesday Trivia now." It's a paid feature for the person getting the alert. Any friend, free or paid, can set one off. You get one only if you're still going, you're friends, and you could already see they were going. Never a feed of everyone's plans. Just the friends backing out of something you're headed to. No counts, no scores.
+
+Choose who you hear about in Settings → Privacy & people, under **Tell me when friends drop out**: No one, Close friends, or All friends (the default). A friend you invited to that event counts as a close friend here. On a free account the setting shows, locked, with a link to the paid plans.
+
 On an event's page, **Who's going** shows who's going. Right under it, **Who liked** shows who Liked it. Naming the people is part of the paid plan. Free and signed-out visitors see the count and a link to the paid plans. See [Who liked](profile-and-privacy.md#who-liked).
 
 Holidays show up in the River as a date to note. You can Like or share one, but there's no Going button.
