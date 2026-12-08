@@ -88,3 +88,6 @@ It started with Portland tech, but events can be from anywhere. See [Getting sta
 
 **An event is missing.**
 Use [Tell us](https://rsvpw.me/tell-us). Paid accounts can also add it themselves, from the event's link. See [Adding events](adding-events.md).
+
+**"You've loaded a lot of pages in the last minute."**
+Signed out, you can load up to 20 pages a minute. Wait a minute and try again, or sign in: the limit doesn't apply once you're signed in. Signing in and calendar feeds don't count toward the 20.

@@ -26,6 +26,8 @@ There's a search box at the top too. It looks through events, venues, topics and
 
 Want to narrow things down by topic? Click a tag on any event. Signed out, you can look at one tag at a time. Sign in to combine them, like AI and startups together.
 
+Signed out, you can load up to 20 pages a minute. Past that, you'll see "You've loaded a lot of pages in the last minute." Wait a minute, or sign in: the 20-a-minute limit doesn't apply once you're signed in.
+
 **Settings** is behind your picture in the top corner. If that opens your profile, click **⚙️ Settings** there.
 
 ## Like and Going
