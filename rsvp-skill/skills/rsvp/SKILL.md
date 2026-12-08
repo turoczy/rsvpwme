@@ -24,7 +24,8 @@ Your app may show these names with a prefix (for example `mcp__rsvpwme__search_e
 | What kinds of events do I go to, which day works best for me | `get_my_history`, then match it against `search_events`. Going there means they said they'd go, not that they attended. |
 | What are my friends going to, is [friend] going to anything this week | `get_friends_going` (close friends come first; `from`/`to` YYYY-MM-DD for a date range). For one friend, look for their name in each event's `friends_going`. |
 | Who do I go to events with most | `get_my_regulars` (friends ranked by past events you both said Going to; `since`/`until` optional) |
-| What's in my Inbox, what needs my attention (invites from friends, follow requests, new followers) | `get_my_inbox` |
+| What's in my Inbox, what needs my attention (invites from friends, follow requests, new followers, "Still going?" questions, friends who dropped out) | `get_my_inbox` |
+| Answer "Still going?" for an event tomorrow | `answer_still_going` (`on`: true = Still going, false = Can't make it; only when they tell you which) |
 | Who do I follow | `get_my_follows` (people and tags) |
 | What tags can I filter by | `list_tags` |
 | Like or un-Like an event | `set_liked` (only when they ask) |
@@ -41,3 +42,4 @@ Your app may show these names with a prefix (for example `mcp__rsvpwme__search_e
 8. **Errors.** If a tool says it needs the paid plan, pass that along: searching is free, their own plans and friends are on the paid plan. If it says they've hit a limit, tell them to wait and try again.
 9. **Use the site's words.** Like, Going, River.
 10. **City and town.** On an event, `city` is the metro area and `town`, when known, is where it actually is. A Vancouver, WA event has city "Portland" and town "Vancouver, WA". Say the town.
+11. **Going means they'll be there.** Their friends count on it. If they aren't sure they'll make it, suggest Liking the event instead of Going. If `get_my_inbox` has a "Still going?" question, ask them, then answer it with `answer_still_going`. Can't make it takes Going off and keeps the Like. Answering is free on any connection that allowed Liking.
