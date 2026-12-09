@@ -60,8 +60,14 @@ Holidays show up in the River as a date to note. You can Like or share one, but 
 
 Your own page. Only you see it.
 
-- **Events with friends**: what your friends are going to, this week and later. A friend who has changed **Who sees my Likes** or **Who sees when I'm Going** may not show. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going). The ones you're Going to come first, then the ones you Liked, then the ones the most friends are going to. **More →** opens the full list ([rsvpw.me/me/friends-going](https://rsvpw.me/me/friends-going)).
-- **This week — just you so far** and **Later: just you so far**: the events you Liked or are Going to that no friend is going to yet. The Later list has a **Show** switch: All, Going or Liked. **Past events →** opens the ones that are over.
+- **Events with friends**: invites from friends, and what your friends are going to this week. It's left out when there's nothing in it but your friends do have later plans.
+- **This week — just you so far**: the events this week you Liked or are Going to that no friend is going to yet.
+- **Later with friends**: what your friends are going to after this week. **More →** opens the full list ([rsvpw.me/me/friends-going](https://rsvpw.me/me/friends-going)).
+- **Later: just you so far**: the events after this week you Liked or are Going to that no friend is going to yet. It has a **Show** switch: All, Going or Liked. **Past events →** opens the ones that are over.
+
+In both friends' sections, the ones you're Going to come first, then the ones you Liked, then the ones the most friends are going to. A friend who has changed **Who sees my Likes** or **Who sees when I'm Going** may not show. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
+
+
 - In the sidebar: **Invite your friends**, a **Pro tip** for setting up your AI (until you've [connected one](connect-your-ai.md)), the **Follow up to 3 people** card on a free account (its circles show who's using your 3 spots), **Your Top 8 friends**, and **Calendar feed**. Paid accounts also get **Add events from anywhere** ([Adding events](adding-events.md)).
 
 **Your first days.** Until you mark Going on something, the top of My events helps you get started: popular events this week in your city to Like, a nudge to invite a friend, and when you and a friend both Like the same event, "Go together?" Each part goes away once you've done it.
