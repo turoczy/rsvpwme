@@ -10,7 +10,7 @@ Look for the **Pro tip** cards on the River, event pages and My events. Until yo
 
 ## What it can do
 
-**Free:** connecting is free. Your AI can search events, look up an event and browse the tags. It can also answer **Still going?** for you the day before something you're going to (Still going or Can't make it), but only on a connection made after this was added, and only if the Allow page listed it. Older connections can't answer it. Disconnect and reconnect the app to allow it. Can't make it takes Going off and keeps the Like. The question closes when the event's day arrives.
+**Free:** connecting is free. Your AI can search events, look up an event and browse the tags. It can also answer **Still going?** for you the day before something you're going to (Still going or Can't make it), but only on a connection made after this was added, and only if the Allow page listed it. Older connections can't answer it. Disconnect and reconnect the app to allow it. Can't make it takes Going off and keeps the Like. The question closes when the event's day arrives. If you've already taken Going off, your AI's Still going answer says "You're not going to this one anymore." and changes nothing.
 
 We tell your AI that Going means you plan to be there. If you're not sure you'll make it, it suggests a Like instead.
 
@@ -69,7 +69,9 @@ Click **Deny** and nothing is shared.
 
 ## When you connect a new app
 
-We email you. The subject starts "A new app", for example "A new app can see your RSVP w/ me account". If that wasn't you, the email has a link to disconnect it.
+We email you. The subject starts "A new app", for example "A new app can see your RSVP w/ me account". If that wasn't you, the email has a link to disconnect it. You get it again if an app you already connected is allowed to do more, like answering **Still going?**.
+
+The Allow page lists what the app will be able to do, including answering **Still going?** for you when that's part of the access.
 
 ## Seeing and disconnecting
 
