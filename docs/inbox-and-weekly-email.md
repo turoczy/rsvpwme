@@ -52,9 +52,16 @@ It's on by default. Turn it off in Settings → Calendar & email, or with the li
 
 ## Reminder emails
 
-The day before something you're Going to, at 10:30AM your time (your city's time zone, or Pacific if you haven't picked a city), you get one email: "Still going tomorrow?" It lists everything you're going to tomorrow, each with **Still going** and **Can't make it**. One email a day, however many events. Every account gets it, free and paid.
+The day before something you're Going to, at 10:30AM your time (your city's time zone, or Pacific if you haven't picked a city), you get one email: "Still going tomorrow?" It looks like the weekly email. Each event is there, linked to its page, with its date, time and venue. Under each one are two buttons: **Still going** and **Can't make it**. One email a day, however many events. Every account gets it, free and paid.
 
-You don't need to sign in to answer. Each button opens a page on rsvpw.me with the question again. Tap your answer there. Can't make it takes Going off and keeps the Like. The buttons work only for you, only for that event, and only until the event's day arrives. After that the page says "This question has closed."
+You don't need to sign in to answer.
+
+- **Still going** opens the event's page. Nothing changes.
+- **Can't make it** opens the event's page and takes the event off your Going list as the page opens. The page says "Took it off your list. It stays in your Likes." Friends who could see you were going get the usual "can't make it" notice, the same as if you'd tapped the Going button off. Tap it again later (say, after you turned Going back on) and it takes it off again.
+
+Both buttons work only for you, only for that event, and only until the event's day arrives. After that the page says the question has closed, and nothing changes.
+
+**Don't forward this email.** Whoever opens **Can't make it** in a forwarded copy takes the event off your list, not theirs.
 
 It's on by default. Turn it off in Settings → Calendar & email (uncheck **Reminder emails**), or with the link at the bottom of the email. The question still shows up in your Inbox.
 
