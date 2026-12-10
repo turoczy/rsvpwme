@@ -56,6 +56,16 @@ Holidays show up in the River as a date to note. You can Like or share one, but 
 
 **Private event** on an event means its source page is private, like a private Luma event. We show what the source page shares, with a link to it for the rest.
 
+## Similar events
+
+Scroll to the bottom of an event's page and you'll see **Similar events**, if you're signed in. It's up to 4 upcoming events like this one, in the same area. They share a tag with it. If there aren't enough of those, it fills in with events at the same venue, then events the same week.
+
+You won't see ones you're already Going to. Your **IRL only** switch applies, so online events stay out when it's on. And it doesn't show on holidays, on online events, or on events outside a place we cover.
+
+On a paid account, you get the real cards. The ones your friends are going to come first: close friends, then friends, then friends who Liked it. After that come events with tags you often go to, then the soonest. Each card says why it's there: "Jordan is going," "2 friends liked this," or the tag it shares. A friend only shows up if their own **Who sees my Likes and Going** settings include you. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
+
+On a free account, you see blurred placeholder cards and **Upgrade to unlock similar events**. Signed out, it isn't there.
+
 ## My events
 
 Your own page. Only you see it.

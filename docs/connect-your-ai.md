@@ -10,7 +10,7 @@ Look for the **Pro tip** cards on the River, event pages and My events. Until yo
 
 ## What it can do
 
-**Free:** connecting is free. Your AI can search events, look up an event and browse the tags. It can also answer **Still going?** for you the day before something you're going to (Still going or Can't make it), but only on a connection made after this was added, and only if the Allow page listed it. Older connections can't answer it. Disconnect and reconnect the app to allow it. Can't make it takes Going off and keeps the Like. The question closes when the event's day arrives. If you've already taken Going off, your AI's Still going answer says "You're not going to this one anymore." and changes nothing.
+**Free:** connecting is free. Your AI can search events, look up an event and browse the tags. It can also find events like one you name (`get_similar_events`): events that share a tag, the same venue, or the same week, soonest first. It can also answer **Still going?** for you the day before something you're going to (Still going or Can't make it), but only on a connection made after this was added, and only if the Allow page listed it. Older connections can't answer it. Disconnect and reconnect the app to allow it. Can't make it takes Going off and keeps the Like. The question closes when the event's day arrives. If you've already taken Going off, your AI's Still going answer says "You're not going to this one anymore." and changes nothing.
 
 We tell your AI that Going means you plan to be there. If you're not sure you'll make it, it suggests a Like instead.
 
@@ -23,6 +23,7 @@ Searches follow your **IRL only** switch on the River: with it on, online events
 - Which friends are going, for any dates you name ("Is my friend Stephen going to anything on Friday?"). It sees only what each friend lets you see. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
 - Which friends you most often say you're Going to the same events with
 - Your Inbox: invites, follow requests, notifications, introductions from friends who think you should meet someone, your **Still going?** questions, and drop-out alerts (it can read them, not send them)
+- Similar events, ranked the way the event page ranks them, with why each one is there and which friends are going (same rule: only what each friend lets you see)
 - Like and un-Like events for you. The Allow page says so when the app asks for it. We tell your AI to Like only when you ask.
 
 It can't change anything else.
@@ -41,6 +42,7 @@ Ask the way you'd ask a friend. A few to start with:
 - "Any AI or startup events in Seattle next month?"
 - "What kinds of events can you search for?"
 - "Tell me about this event: https://rsvpw.me/events/…" (paste any event link)
+- "Show me more events like this one." (with an event link)
 
 **Paid:**
 
