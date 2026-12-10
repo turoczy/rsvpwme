@@ -75,7 +75,7 @@ The Allow page lists what the app will be able to do, including answering **Stil
 
 ## Seeing and disconnecting
 
-Settings → Integrations → **Connect your AI** lists every connection: its name, what it can do, when it was created and last used. Click **Revoke** to disconnect one, and it stops working, even if your AI app refreshed its sign-in after you opened the page. Your AI app can also disconnect itself. If a connection was already gone (say, you revoked it in another tab), you'll see "Already disconnected." There's also a list of recent agent activity: what your AI changed (like a Like) and any time it hit a limit. Activity older than 30 days is deleted.
+Settings → Integrations → **Connect your AI** lists every connection: its name, what it can do, when it was created and last used. Click **Revoke** to disconnect one, and it stops working, even if your AI app refreshed its sign-in after you opened the page. Your AI app can also disconnect itself. If a connection was already gone (say, you revoked it in another tab), you'll see "Already disconnected." There's also a list of recent agent activity: what your AI changed (like a Like) and any time it hit a limit. When an answer didn't change anything, it reads "<app> answered Still going for <event>, but nothing changed". Activity older than 30 days is deleted.
 
 Paid accounts can also make up to 5 **tokens for other apps** in the same spot.
 

@@ -56,12 +56,14 @@ The day before something you're Going to, at 10:30AM your time (your city's time
 
 You don't need to sign in to answer.
 
-- **Still going** opens the event's page. Nothing changes.
-- **Can't make it** opens the event's page and takes the event off your Going list as the page opens. The page says "Took it off your list. It stays in your Likes." Friends who could see you were going get the usual "can't make it" notice, the same as if you'd tapped the Going button off. Tap it again later (say, after you turned Going back on) and it takes it off again.
+- **Still going** opens the event's page. Nothing changes. If you've taken Going off since, and you're signed in, the page says "You're not going to this one anymore." Still nothing changes.
+- **Can't make it** opens the event's page and takes the event off your Going list as the page opens. The page says "Took it off your list. It stays in your Likes." Friends who could see you were going get the usual "can't make it" notice, the same as if you'd tapped the Going button off. Tap it again later (say, after you turned Going back on) and it takes it off again. If the event was merged into another one, **Can't make it** takes Going off the one it was merged into, as long as the question is still open.
 
 Both buttons work only for you, only for that event, and only until the event's day arrives. After that the page says the question has closed, and nothing changes.
 
-**Don't forward this email.** Whoever opens **Can't make it** in a forwarded copy takes the event off your list, not theirs.
+**Don't forward this email.** Whoever opens **Can't make it** in a forwarded copy takes the event off your list, not theirs. A forwarded **Still going** link can't change anyone's Going, and it doesn't show whether you're going.
+
+When you get to an event from one of these links, tapping Going or Like doesn't jump the page.
 
 It's on by default. Turn it off in Settings → Calendar & email (uncheck **Reminder emails**), or with the link at the bottom of the email. The question still shows up in your Inbox.
 
@@ -69,7 +71,7 @@ It's on by default. Turn it off in Settings → Calendar & email (uncheck **Remi
 
 On a paid account, RSVP w/ me can buzz your phone or computer. Two kinds, and only the ones you switch on:
 
-- **Friend invites.** When a friend invites you to something, or can't make it any more (a drop-out alert in your Inbox). Invites that come in overnight wait until 8:00AM.
+- **Friend invites.** When a friend invites you to something, or can't make it any more (a drop-out alert in your Inbox). Invites that come in overnight wait until 8:00AM. Invites have their own daily limit (10 a day), separate from reminders, so a busy day of invites doesn't use up your reminders. An invite over the limit still shows in your Inbox. It just doesn't buzz.
 - **Day-before reminders.** Around 5:00PM Pacific the day before anything you're Going to. One buzz, even on a busy day. (Likes don't count.) Tap it to open your Inbox, where you can answer **Still going** or **Can't make it**.
 
 We don't send between 10:00PM and 8:00AM your time (your city's time zone, or Pacific if you haven't picked a city). An invite that lands overnight waits for 8:00AM. A reminder, or a drop-out alert, that would land overnight just doesn't buzz. It's still in your Inbox. A missed buzz beats a 2:00AM one.
