@@ -1,6 +1,6 @@
 # Inviting people
 
-Two kinds of invites: your invite link brings someone new to RSVP w/ me, and an event invite asks a friend along to one event. Both are free.
+Two kinds of invites: your invite link brings someone new to RSVP w/ me, and an event invite asks a friend along to one event. Both are free. Friend groups, for inviting several friends at once, are part of the paid plan.
 
 ## Your invite link
 
@@ -27,9 +27,39 @@ Click **Invite** on an event in the River, or **Invite friends** on the event's 
 
 - **Copy link**, or post it to Bluesky, Twitter, LinkedIn, Threads, Mastodon or Email.
 - **Send to my agent** copies the event for your AI. See [Connect your AI](connect-your-ai.md).
-- **Invite friends on RSVP w/ me** (click to open it). Type @ and a friend's name. Friends are people you follow who follow you back. Up to 10 friends a day. They'll see it on their page and in their Inbox, and can answer I'm in, Maybe or Can't. **I'm in** marks them Going. Only you see their answers, in your Inbox under **Invites**. On the event's own page, friends who Liked it are listed first, marked "Liked it." Friends who are already Going can't be picked, and ones you already invited are marked "Invited," so nobody gets invited twice.
+- **Invite friends on RSVP w/ me** (click to open it). Type @ and a friend's name. Friends are people you follow who follow you back. Up to 10 friends at a time, and 10 a day on a free account (30 a day on a paid one). More on that under [Limits](#limits). Paid accounts can also pick a group (see [Friend groups](#friend-groups-paid)). They'll see it on their page and in their Inbox, and can answer I'm in, Maybe or Can't. **I'm in** marks them Going. Only you see their answers, in your Inbox under **Invites**. On the event's own page, friends who Liked it are listed first, marked "Liked it." Friends who are already Going can't be picked, and ones you already invited are marked "Invited," so nobody gets invited twice.
 - **Invite by email** (click to open it). Up to 10 addresses a day. We email each one the event and don't keep the address.
 
 Here's what that looks like. There's a Thursday happy hour you're Going to and you'd rather not walk in alone. Click **Invite**, open **Invite friends on RSVP w/ me**, type @ and start typing Stephen, pick your friend Stephen and click **Send invites**. Stephen sees "(your name) invited you" on his page and in his Inbox. He taps **I'm in**, and now you'll know someone in the room.
+
+## Friend groups (paid)
+
+A friend group is a name for a set of friends, like "Tech" or "Startup", so you can invite them all to an event at once instead of adding each one.
+
+- **Close friends** is a group already. It's the friends you've starred, and it's always first in the list. To change who's in it, star or unstar someone. You can't rename it or delete it.
+- Groups are private. Nobody sees they're in a group, or what the group is called. Invites still read "(your name) invited you."
+- Only friends can be in a group. If you stop being friends with someone, or block them, they drop out of your groups.
+
+**Using a group:** in the invite box, type the group's name in the **To:** box. No special character needed. (A **#** is for tags.) Groups show up first, marked with the number of friends. Pick one and its friends appear as chips. Friends who are already Going or already invited show up grey and don't get another invite.
+
+**Green and red chips:** the first 10 chips, or fewer if you have fewer invites left today, are green. Those will be sent. The rest are red and say "won't send." Remove a green chip and the next red one turns green. Under the box you'll see something like "10 will be sent · 3 over the limit (10 at a time)." **Send** sends the green ones only.
+
+**Suggested groups:** if you often go to events with the same friends, we'll offer a group. For example: "You've gone to 4 AI events with Ana and Ben. Make a group?" We look at events you and a friend both said Going to, by topic. A friend counts after at least 2 shared events on that topic, and a suggestion needs at least 2 friends. Likes don't count. You see up to 3 suggestions. Click **Make group** to create it, or **Dismiss**, and that suggestion never comes back.
+
+**Managing groups:** the **Friend groups** page, linked from your profile settings next to Close friends, is where you create, rename and delete groups, and add or remove friends. Your AI can do the same. See [Connect your AI](connect-your-ai.md#friend-groups-and-invites-paid).
+
+### Limits
+
+| | Free | Paid |
+|---|---|---|
+| Friends per send | 10 | 10 |
+| Friend invites a day | 10 | 30 |
+| Email invites a day | 10 | 10 |
+| Groups | | Up to 10, with up to 10 friends each |
+
+- Close friends doesn't count toward the 10 groups, and can hold more than 10 friends. When you pick it, the chips follow the green and red rule above.
+- Any one person can get 3 invites from everyone, combined, every 30 days. Extra ones are held quietly. Nobody is told.
+- Invites you send from the website and through your AI share the same daily count.
+- The invite box shows how many invites you have left today.
 
 **Let them follow me** adds your invite link to what you share. Anyone it's forwarded to sees who you are. Signed out, they also see whether you're going, liked it or are interested. It starts checked. Uncheck it for one share, or turn the default off in Settings → Privacy & people. To stop links you've already shared, pause your invite link or get a fresh one.

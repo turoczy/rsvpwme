@@ -26,9 +26,40 @@ Searches follow your **IRL only** switch on the River: with it on, online events
 - Similar events, ranked the way the event page ranks them, with why each one is there and which friends are going (same rule: only what each friend lets you see)
 - Like and un-Like events for you. The Allow page says so when the app asks for it. We tell your AI to Like only when you ask.
 
-It can't change anything else.
+It can't change anything else, except what you turn on under [Friend groups and invites](#friend-groups-and-invites-paid).
 
 On a free account, if you ask for something that needs the paid plan, your AI gets a short note saying so and keeps helping with search. The note has your own link to the paid plan (a one-time price, no subscription). It works for 30 minutes and goes straight to checkout, with no sign-in. When you've paid, the page says you're all set. If your AI still says "paid plan," start a new chat.
+
+## Friend groups and invites (paid)
+
+Your AI can manage your [friend groups](inviting.md#friend-groups-paid) and invite friends to events for you. Two things you allow separately on the Allow page, both off unless you check them:
+
+- **Manage your friend groups**
+- **Let your AI send event invites to your friends**
+
+Connections made before these existed don't have them. Disconnect and reconnect the app to turn them on.
+
+**What it can do:**
+
+- `list_friend_groups` shows your groups and who's in them.
+- `get_group_suggestions` shows the groups the site would suggest.
+- `create_friend_group`, `rename_friend_group` and `delete_friend_group` do what they say.
+- `add_friend_to_group` and `remove_friend_from_group` change who's in a group.
+- `invite_friends` invites friends, or whole groups, to an event.
+
+Listing groups and suggestions only needs a paid account. The rest need the matching checkbox. Close friends can be listed and invited, but you change it by starring or unstarring friends.
+
+**Naming a friend:** your AI can use a friend's handle or their name. If two of your friends share a name, it asks you which one.
+
+**How inviting works:** nothing is sent right away.
+
+1. Your AI shows you who it will invite, who it skips and why (already Going, already invited), and how many invites you have left today.
+2. It asks you. Nothing is sent until you say yes.
+3. That preview is good for 10 minutes. After that, it makes a new one.
+
+The daily limits are the same as the website, and shared with it. See [Limits](inviting.md#limits). Your friends can't tell an AI sent the invite. It reads "(your name) invited you," like any other.
+
+On a free account, your AI tells you these are part of the paid plan.
 
 ## Things to ask
 
@@ -57,6 +88,9 @@ Ask the way you'd ask a friend. A few to start with:
 - "Anything in my Inbox I need to answer?"
 - "Who am I following?"
 - "Like the first two." (after a search, so it knows which ones)
+- "What friend groups do I have?"
+- "Make a group called Startup with Ana and Ben."
+- "Invite my Tech group to Demo Night."
 
 ## The Allow page
 

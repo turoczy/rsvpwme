@@ -14,9 +14,10 @@ The paid plan is called **Attendee**. It's $9.99 + tax, one time. Pay once. That
 | Show up when people search for you | | ✓ (you can opt out) |
 | Follow people | Up to 3. New members who join through your invite link don't use a spot. | As many as you like |
 | New followers | You approve each one | A public page can auto-approve |
-| Invite friends to events | ✓ | ✓ |
+| Invite friends to events | ✓ 10 a day | ✓ 30 a day |
 | Follow event tags | | ✓ |
 | Close friends | | ✓ |
+| Friend groups, and suggested groups | | ✓ |
 | Similar events at the bottom of an event page | Blurred cards, with an upgrade prompt | ✓ Real cards, friends first |
 | See who Liked an event (**Who liked**) | The count | ✓ Names |
 | Choose who sees your Likes and Going | Friends or Just me | Also Close friends |
@@ -25,7 +26,7 @@ The paid plan is called **Attendee**. It's $9.99 + tax, one time. Pay once. That
 | Add events to the site, one at a time | | ✓ |
 | Weekly email | Your week, plus what your friends are going to | Also what your friends Liked |
 | Notifications on your phone or computer | | Friend invites, drop-out alerts, and day-before reminders |
-| Connect your AI | Search events. Keep 2 apps connected. | Also your plans and friends, and Liking. Keep up to 25 apps connected. |
+| Connect your AI | Search events. Keep 2 apps connected. | Also your plans and friends, and Liking. Manage friend groups and send event invites, if you allow it. Keep up to 25 apps connected. |
 | Paid check by your name | | ✓ |
 
 A few early accounts got an @handle before there was a paid plan. They keep it, their page is private, and they show up in people search like a paid account (and can opt out the same way).

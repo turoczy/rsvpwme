@@ -7,7 +7,7 @@ There are two pieces:
 - **The MCP server** at `https://rsvpw.me/mcp`. This is the connection to your account. When you connect, an rsvpw.me page opens. Sign in there and click Allow. No API key or password to paste.
 - **The skill**, one file ([`rsvp-skill/skills/rsvp/SKILL.md`](rsvp-skill/skills/rsvp/SKILL.md)) that teaches your AI how to use the server well.
 
-Connecting your AI to search events is free. Your plans, friends, Inbox and Liking need the paid plan. [See what the paid plan adds](https://rsvpw.me/upgrade?reason=ai).
+Connecting your AI to search events is free. Your plans, friends, Inbox, Liking, friend groups and event invites need the paid plan. [See what the paid plan adds](https://rsvpw.me/upgrade?reason=ai).
 
 Your RSVP w/ me settings (Integrations → Connect your AI) also have a setup prompt you can paste into your AI.
 
