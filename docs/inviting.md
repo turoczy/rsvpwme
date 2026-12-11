@@ -40,13 +40,13 @@ A friend group is a name for a set of friends, like "Tech" or "Startup", so you 
 - Groups are private. Nobody sees they're in a group, or what the group is called. Invites still read "(your name) invited you."
 - Only friends can be in a group. If you stop being friends with someone, or block them, they drop out of your groups.
 
-**Using a group:** in the invite box, type the group's name in the **To:** box. No special character needed. (A **#** is for tags.) Groups show up first, marked with the number of friends. Pick one and its friends appear as chips. Friends who are already Going or already invited show up grey and don't get another invite.
+**Using a group:** in the invite box, your groups sit in a row above the **To:** box, Close friends first, each with how many friends are in it. Tap one and its friends appear as chips. Tap it again to take them back out. You can also type the group's name in the **To:** box. No special character needed. (A **#** is for tags.) **+ New group** takes you to your Friend groups page. Friends who are already Going or already invited show up grey and don't get another invite.
 
 **Green and red chips:** the first 10 chips, or fewer if you have fewer invites left today, are green. Those will be sent. The rest are red and say "won't send." Remove a green chip and the next red one turns green. Under the box you'll see something like "10 will be sent · 3 over the limit (10 at a time)." **Send** sends the green ones only.
 
 **Suggested groups:** if you often go to events with the same friends, we'll offer a group. For example: "You've gone to 4 AI events with Ana and Ben. Make a group?" We look at events you and a friend both said Going to, by topic. A friend counts after at least 2 shared events on that topic, and a suggestion needs at least 2 friends. Likes don't count. You see up to 3 suggestions. Click **Make group** to create it, or **Dismiss**, and that suggestion never comes back.
 
-**Managing groups:** the **Friend groups** page, linked from your profile settings next to Close friends, is where you create, rename and delete groups, and add or remove friends. Your AI can do the same. See [Connect your AI](connect-your-ai.md#friend-groups-and-invites-paid).
+**Managing groups:** the **Friend groups** page (Settings → Privacy & people → **Manage groups**) is where you create, rename and delete groups, and add or remove friends. Your AI can do the same. See [Connect your AI](connect-your-ai.md#friend-groups-and-invites-paid).
 
 ### Limits
 
