@@ -24,14 +24,14 @@ We tell your AI that Going means you plan to be there. If you're not sure you'll
 
 Searches follow your **IRL only** switch on the River: with it on, online events are left out and your AI is told so. Ask for "online events" or "in person only" in a chat to change that for one question, and the switch stays as it is.
 
-**Changes it can make, if you allow them.** The Allow page (and the question your AI asks when it signs you up from a terminal, below) has one line for these, off unless you say yes: **Answer invites, mark Going, approve follow requests and change your settings, when you ask.** With it, your AI can:
+**Changes it can make, if you allow them.** The Allow page (and the question your AI asks when it signs you up from a terminal, below) has one line for these, off unless you say yes: **Answer invites, mark you Going, approve follow requests, and change who can see you and your settings. It should confirm with you in the chat first.** That last part is what we ask your AI to do; we can't check it from our side. With it, your AI can:
 
 - Answer an invite from a friend: I'm in (which also marks you Going), Maybe, or Can't.
 - Mark you Going to an event, or take Going off. We tell your AI to do it only when you ask.
-- Approve or decline a follow request. A declined person isn't told. "Approve all" is only there when the website offers it.
-- Change your settings, the same ones as your Settings page. The weekly email and IRL only change right away. Anything that changes who sees what (who sees you, who sees your Likes or Going, whether your city shows) is a preview first: your AI tells you what would change, and nothing happens until you say yes. A Public profile and Close friends as an audience are on the paid plan, so a free account's AI can't turn them on.
+- Approve or decline a follow request. A declined person isn't told. "Approve all" is only there when the website offers it. With this line on, your AI sees who is asking but not their bio.
+- Change your settings, the same ones as your Settings page. The weekly email and IRL only change right away. Anything that changes who sees what (who sees you, who sees your Likes or Going, whether your city shows) is a preview first: your AI is told to show you what would change and wait for your yes. A Public profile and Close friends as an audience are on the paid plan, so a free account's AI can't turn them on.
 
-It can't change anything else, except what you turn on under [Friend groups and invites](#friend-groups-and-invites-paid). Inviting friends to an event is free too, with the same daily limits as the website, if you allow it on the Allow page. It shows you who it will invite and waits for your yes.
+It can't change anything else, except what you turn on under [Friend groups and invites](#friend-groups-and-invites-paid). Inviting friends to an event is free too, with the same daily limits as the website, if you allow it on the Allow page. It's told to show you who it will invite and wait for your yes.
 
 **Paid:** it can also see which friends you most often say you're Going to the same events with, manage your friend groups, and get similar events ranked the way the event page ranks them, with why each one is there and which friends are going (same rule: only what each friend lets you see).
 
@@ -42,7 +42,7 @@ On a free account, if you ask for something that needs the paid plan, your AI ge
 Your AI can manage your [friend groups](inviting.md#friend-groups-paid) and invite friends to events for you. Two things you allow separately on the Allow page, both off unless you check them:
 
 - **Manage your friend groups**
-- **Let your AI send event invites to your friends**
+- **Let your AI send event invites to your friends. It should confirm with you in the chat first.**
 
 Connections made before these existed don't have them. Disconnect and reconnect the app to turn them on.
 
