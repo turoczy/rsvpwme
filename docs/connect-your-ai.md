@@ -128,10 +128,12 @@ Someone typed your address, or you got an email that says "Someone asked to conn
 
 We tell you two ways:
 
-- An email with the subject "An AI was connected to your RSVP w/ me account from a terminal." It says someone connected "an AI app on your computer (from a terminal)," and what it can see: events, the ones you're Going to or Liked, who you follow, which friends are going, and your Inbox.
+- An email with the subject "An AI was connected to your RSVP w/ me account from a terminal." It says someone connected to your account with "an AI app, from a terminal," and what it can see: events, the ones you're Going to or Liked, who you follow, which friends are going, and your Inbox.
 - A notice in your Inbox: "An AI was connected from a terminal on (date). Not you?" with a **Remove** button.
 
 If that wasn't you, tap **Remove** on the notice, or go to Settings → Integrations → **Connect your AI** and click **Revoke** on the connection called Terminal. The key stops working right away. A brand new account doesn't get this alert, since nobody had an account to tell.
+
+If an account was made from a terminal and you then sign in with Google for the first time, we send the same email and Inbox notice for each AI key on that account that still works, so you can remove any you don't know about.
 
 ## The Allow page
 
