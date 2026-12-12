@@ -82,6 +82,8 @@ They're free for everyone. **Close friends** only shows up if you have a close-f
 
 **Public accounts.** If your account is Public, **Friends** here means anyone who can see your profile. The settings page says so.
 
+**Private accounts.** If your account is Private, **Friends** here also means people you approve to follow you, and anyone who opens an event you shared with "Let them follow me" checked. The settings page says that too.
+
 **Going comes with a Like.** Marking Going (or checking in) also Likes the event. That Like follows **Who sees my Likes**, not your Going setting. So people can see you Liked it, even when they can't see you're going.
 
 If you want:
@@ -136,7 +138,7 @@ Your blocks are listed in Settings → Privacy & people under **Blocked users**,
 
 ## Your data
 
-- **Download my data** (Settings → Account) gives you everything we hold about your account as one file. That includes your AI connections and what each one is allowed to do.
+- **Download my data** (Settings → Account) gives you your account's data as one file. Our safety and security records about your account (like safety-filter matches, moderation reviews and security logs) aren't in it. The file includes your AI connections and what each one is allowed to do.
 - **Delete account** is in the Danger zone at the bottom of Settings. You'll type DELETE to confirm. It can't be undone. It removes your friend groups (and who was in them) along with the rest.
 - **Introduction attempts** (when you try to [introduce two friends](friends-and-following.md#connect-dots)) are kept for two days, to enforce the daily limit. Then a daily cleanup deletes them.
 

@@ -37,7 +37,7 @@ Here's what that looks like. There's a Thursday happy hour you're Going to and y
 A friend group is a name for a set of friends, like "Tech" or "Startup", so you can invite them all to an event at once instead of adding each one.
 
 - **Close friends** is a group already. It's the friends you've starred, and it's always first in the list. To change who's in it, star or unstar someone. You can't rename it or delete it.
-- Groups are private. Nobody sees they're in a group, or what the group is called. Invites still read "(your name) invited you."
+- Groups are private. Nobody is told they're in a group, or what the group is called. Invites still read "(your name) invited you." The one exception is Close friends: if you use it for who sees your Likes or Going, the people on it can tell.
 - Only friends can be in a group. If you stop being friends with someone, or block them, they drop out of your groups.
 
 **Using a group:** in the invite box, your groups sit in a row above the **To:** box, Close friends first, each with how many friends are in it. Tap one and its friends appear as chips. Tap it again to take them back out. You can also type the group's name in the **To:** box. No special character needed. (A **#** is for tags.) **+ New group** takes you to your Friend groups page. Friends who are already Going or already invited show up grey and don't get another invite.
