@@ -26,7 +26,7 @@ The paid plan is called **Attendee**. It's $9.99 + tax, one time. Pay once. That
 | Add events to the site, one at a time | | ✓ |
 | Weekly email | Your week, plus what your friends are going to | Also what your friends Liked |
 | Notifications on your phone or computer | | Friend invites, drop-out alerts, and day-before reminders |
-| Connect your AI | Search events. Keep 2 apps connected. | Also your plans and friends, and Liking. Manage friend groups and send event invites, if you allow it. Keep up to 25 apps connected. |
+| Connect your AI | Everything that's free on the website: search events, see your plans, friends and Inbox, Like, and (if you allow it) answer invites, mark Going, approve follow requests, change settings and send event invites. Keep 2 apps connected. Sign up or sign in from a terminal. | Also who you go to events with, and managing friend groups, if you allow it. Keep up to 25 apps connected. |
 | Paid check by your name | | ✓ |
 
 A few early accounts got an @handle before there was a paid plan. They keep it, their page is private, and they show up in people search like a paid account (and can opt out the same way).
@@ -46,7 +46,7 @@ You'll feel the edges when you want more than that. For example:
 
 - You follow three people and want a fourth. Free stops at 3. (Unfollowing someone frees up a spot.)
 - You want the events you're Going to to show up in Google, Apple or Outlook Calendar on their own. That's the calendar feed.
-- You ask your AI "What am I up to this weekend?" On free, it can search events for you. Your own plans and friends are part of the paid plan.
+- You ask your AI "Who do I go to events with most?" or to make a friend group. Your AI can do everything that's free on the website for you. Those two are part of the paid plan.
 
 When you bump into one of those, the site says so and shows you the paid plan right there.
 
@@ -60,7 +60,7 @@ Three ways in. Same plan, same price.
 
 - Go to [rsvpw.me/pricing](https://rsvpw.me/pricing), sign in, and click **Buy**.
 - Click the upgrade link wherever the site tells you something is part of a paid account.
-- On a free account, if you ask your AI for something paid, its note includes your own link to the paid plan. That link works for 30 minutes and goes straight to checkout, no sign-in. More on [Connect your AI](connect-your-ai.md).
+- On a free account, if you ask your AI for something that's paid on the website too, its note includes your own link to the paid plan. That link works for 30 minutes and goes straight to checkout, no sign-in. More on [Connect your AI](connect-your-ai.md).
 
 Payments are processed by Stripe, and your receipt comes from Stripe. Sales tax is added at checkout where it applies.
 

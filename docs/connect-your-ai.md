@@ -10,25 +10,32 @@ Look for the **Pro tip** cards on the River, event pages and My events. Until yo
 
 ## What it can do
 
-**Free:** connecting is free. Your AI can search events, look up an event and browse the tags. It can also find events like one you name (`get_similar_events`): events that share a tag, the same venue, or the same week, soonest first. It can read these help pages too (`get_help`), so you can ask it how something on RSVP w/ me works. It can also answer **Still going?** for you the day before something you're going to (Still going or Can't make it), but only on a connection made after this was added, and only if the Allow page listed it. Older connections can't answer it. Disconnect and reconnect the app to allow it. Can't make it takes Going off and keeps the Like. The question closes when the event's day arrives. If you've already taken Going off, your AI's Still going answer says "You're not going to this one anymore." and changes nothing.
+**Whatever is free on the website is free from your AI.** Connecting is free, and a free account's AI can do what you can do on a free account. It can:
+
+- Search events, look up an event and browse the tags. It can also find events like one you name (`get_similar_events`): events that share a tag, the same venue, or the same week, soonest first.
+- Read these help pages (`get_help`), so you can ask it how something on RSVP w/ me works.
+- See what you see: events you've Liked or are Going to, your past events, who you follow, which friends are going for any dates you name ("Is my friend Stephen going to anything on Friday?"), and your Inbox (invites, follow requests, notifications, introductions, your **Still going?** questions, and drop-out alerts). It sees only what each friend lets you see. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
+- Read your settings: who sees you, who sees your Likes and Going, the weekly email, IRL only and whether your city shows.
+- Like and un-Like events for you, and answer **Still going?** for you the day before something you're going to (Still going or Can't make it). The Allow page says so when the app asks for it, and you have to say yes. Older connections can't do this. Disconnect and reconnect the app to allow it. Can't make it takes Going off and keeps the Like. The question closes when the event's day arrives.
+
+The small notes your AI can add to an event that mention you or your friends are on the paid plan. A free account's AI gets the event itself.
 
 We tell your AI that Going means you plan to be there. If you're not sure you'll make it, it suggests a Like instead.
 
 Searches follow your **IRL only** switch on the River: with it on, online events are left out and your AI is told so. Ask for "online events" or "in person only" in a chat to change that for one question, and the switch stays as it is.
 
-**Paid:** it can also see your plans and friends, and Like events for you. That means:
+**Changes it can make, if you allow them.** The Allow page (and the question your AI asks when it signs you up from a terminal, below) has one line for these, off unless you say yes: **Answer invites, mark Going, approve follow requests and change your settings, when you ask.** With it, your AI can:
 
-- Events you've Liked or are Going to, and your past events
-- Who you follow (people and tags)
-- Which friends are going, for any dates you name ("Is my friend Stephen going to anything on Friday?"). It sees only what each friend lets you see. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
-- Which friends you most often say you're Going to the same events with
-- Your Inbox: invites, follow requests, notifications, introductions from friends who think you should meet someone, your **Still going?** questions, and drop-out alerts (it can read them, not send them)
-- Similar events, ranked the way the event page ranks them, with why each one is there and which friends are going (same rule: only what each friend lets you see)
-- Like and un-Like events for you. The Allow page says so when the app asks for it. We tell your AI to Like only when you ask.
+- Answer an invite from a friend: I'm in (which also marks you Going), Maybe, or Can't.
+- Mark you Going to an event, or take Going off. We tell your AI to do it only when you ask.
+- Approve or decline a follow request. A declined person isn't told. "Approve all" is only there when the website offers it.
+- Change your settings, the same ones as your Settings page. The weekly email and IRL only change right away. Anything that changes who sees what (who sees you, who sees your Likes or Going, whether your city shows) is a preview first: your AI tells you what would change, and nothing happens until you say yes. A Public profile and Close friends as an audience are on the paid plan, so a free account's AI can't turn them on.
 
-It can't change anything else, except what you turn on under [Friend groups and invites](#friend-groups-and-invites-paid).
+It can't change anything else, except what you turn on under [Friend groups and invites](#friend-groups-and-invites-paid). Inviting friends to an event is free too, with the same daily limits as the website, if you allow it on the Allow page. It shows you who it will invite and waits for your yes.
 
-On a free account, if you ask for something that needs the paid plan, your AI gets a short note saying so and keeps helping with search. The note has your own link to the paid plan (a one-time price, no subscription). It works for 30 minutes and goes straight to checkout, with no sign-in. When you've paid, the page says you're all set. If your AI still says "paid plan," start a new chat.
+**Paid:** it can also see which friends you most often say you're Going to the same events with, manage your friend groups, and get similar events ranked the way the event page ranks them, with why each one is there and which friends are going (same rule: only what each friend lets you see).
+
+On a free account, if you ask for something that needs the paid plan, your AI gets a short note saying so and keeps helping with everything else. The note has your own link to the paid plan (a one-time price, no subscription). It works for 30 minutes and goes straight to checkout, with no sign-in. When you've paid, the page says you're all set. If your AI still says "paid plan," start a new chat.
 
 ## Friend groups and invites (paid)
 
@@ -59,13 +66,13 @@ Listing groups and suggestions only needs a paid account. The rest need the matc
 
 The daily limits are the same as the website, and shared with it. See [Limits](inviting.md#limits). Your friends can't tell an AI sent the invite. It reads "(your name) invited you," like any other.
 
-On a free account, your AI tells you these are part of the paid plan.
+On a free account, your AI tells you the friend group tools are part of the paid plan. Inviting friends to an event works on a free account too, if you allowed it.
 
 ## Things to ask
 
 Ask the way you'd ask a friend. A few to start with:
 
-**Anyone (free):**
+**Free:**
 
 - "What's happening in Portland this weekend?"
 - "Find me a free meetup next week."
@@ -74,23 +81,57 @@ Ask the way you'd ask a friend. A few to start with:
 - "What kinds of events can you search for?"
 - "Tell me about this event: https://rsvpw.me/events/…" (paste any event link)
 - "Show me more events like this one." (with an event link)
-
-**Paid:**
-
 - "What am I up to this weekend?"
 - "What did I Like that's coming up?"
 - "Are any of my friends going to something this week?"
 - "Is my friend Stephen going to anything on Friday?"
 - "Two things Thursday night. Which one has more of my friends going?" (close friends count first)
-- "Who do I go to events with most?"
 - "What kinds of events do I usually go to?"
-- "Find me upcoming events like the ones I usually go to."
 - "Anything in my Inbox I need to answer?"
 - "Who am I following?"
 - "Like the first two." (after a search, so it knows which ones)
+- "Who can see my Likes?"
+
+**Free, if you allowed changes:**
+
+- "Say I'm in for Ana's invite."
+- "Mark me Going to Demo Night."
+- "Approve the follow request from Ben."
+- "Turn off my weekly email."
+
+**Paid:**
+
+- "Who do I go to events with most?"
+- "Find me upcoming events like the ones I usually go to."
 - "What friend groups do I have?"
 - "Make a group called Startup with Ana and Ben."
 - "Invite my Tech group to Demo Night."
+
+## No browser? Sign up or sign in from your terminal
+
+If you use Claude Code or another AI that runs in a terminal, you don't need to open a browser at all. Tell it "Sign me up for RSVP w/ me" or "Connect my RSVP w/ me." It works the same whether you already have an account or not.
+
+1. Your AI asks for the email on your Google account. Use that email: it's how you'll sign in on the website later.
+2. We email you a code. The subject contains **RSVP w/ me code**, and the code is in the body, never in the subject. It's 6 digits, works once, and expires in 15 minutes. If your AI can read your email, it fetches the code itself. It checks every 30 seconds for up to 5 minutes, so it may say "waiting on the email." If it can't read your email, it asks you to find the message (check spam) and read it the code.
+3. Your AI asks a few questions, one at a time. If you're new: the name you want shown, how visible you want to be (Anonymous, Private or Public), whether you want the weekly email, and whether to show your city. Skip a question and you get the website's defaults: Private, weekly email on, city hidden. Public is on the paid plan, so a free account that picks it is saved as Private and your AI gets your upgrade link. Everyone is then asked what your AI may do: Like events, answer invites and change settings, and send invites to friends. Each one is off unless you say yes. If you already have an account, you're only asked that last part. Your privacy settings aren't touched.
+4. You get a key, shown once, and the exact command to connect it. For Claude Code that's `claude mcp add --transport http rsvpwme https://rsvpw.me/mcp --header "Authorization: Bearer <key>"`. Your AI runs it, with your OK, and checks your Inbox so you can see it work.
+
+A new account is free, like any other. The key shows up in Settings → Integrations → **Connect your AI** as **Terminal** with the date. You can keep up to 5 personal keys. If you already have 5, your AI tells you to remove one in Settings first.
+
+**If the email says to sign in with Google first:** your account's last Google sign-in is more than 90 days old. Sign in with Google on rsvpw.me once, then ask your AI to try again. If the email says "We couldn't do this for this address," your AI can't connect that address. Questions? [support@rsvpw.me](mailto:support@rsvpw.me).
+
+### If you didn't ask for a code
+
+Someone typed your address, or you got an email that says "Someone asked to connect an AI to your RSVP w/ me account from a terminal." Don't use the code, and nothing changes. The code does nothing unless it's entered. A new account isn't made from a code that's never used.
+
+### When an AI connects to your existing account from a terminal
+
+We tell you two ways:
+
+- An email with the subject "An AI was connected to your RSVP w/ me account from a terminal." It says someone connected "an AI app on your computer (from a terminal)," and what it can see: events, the ones you're Going to or Liked, who you follow, which friends are going, and your Inbox.
+- A notice in your Inbox: "An AI was connected from a terminal on (date). Not you?" with a **Remove** button.
+
+If that wasn't you, tap **Remove** on the notice, or go to Settings → Integrations → **Connect your AI** and click **Revoke** on the connection called Terminal. The key stops working right away. A brand new account doesn't get this alert, since nobody had an account to tell.
 
 ## The Allow page
 
@@ -102,6 +143,7 @@ Click **Deny** and nothing is shared.
 
 - **Free:** keep 2 AI apps connected at once, and connect up to 2 new ones an hour and 3 a day. Reconnecting an app you already have doesn't count. Connecting a third disconnects one, and the Allow page tells you which.
 - **Paid:** keep up to 25 connected at once.
+- **Keys from a terminal:** these are personal keys. You can have up to 5 at once, on any account.
 
 ## When you connect a new app
 
