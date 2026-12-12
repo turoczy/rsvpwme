@@ -84,6 +84,8 @@ They're free for everyone. **Close friends** only shows up if you have a close-f
 
 **Private accounts.** If your account is Private, **Friends** here also means people you approve to follow you, and anyone who opens an event you shared with "Let them follow me" checked. The settings page says that too.
 
+**"Let them follow me" links.** On any account that isn't Anonymous, **Friends** also includes anyone who opens an event you shared with "Let them follow me" checked. The settings page says so whenever it applies.
+
 **Going comes with a Like.** Marking Going (or checking in) also Likes the event. That Like follows **Who sees my Likes**, not your Going setting. So people can see you Liked it, even when they can't see you're going.
 
 If you want:
