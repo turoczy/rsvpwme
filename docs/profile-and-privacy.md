@@ -136,8 +136,8 @@ Your blocks are listed in Settings → Privacy & people under **Blocked users**,
 
 ## Your data
 
-- **Download my data** (Settings → Account) gives you everything we hold about your account as one file.
-- **Delete account** is in the Danger zone at the bottom of Settings. You'll type DELETE to confirm. It can't be undone.
+- **Download my data** (Settings → Account) gives you everything we hold about your account as one file. That includes your AI connections and what each one is allowed to do.
+- **Delete account** is in the Danger zone at the bottom of Settings. You'll type DELETE to confirm. It can't be undone. It removes your friend groups (and who was in them) along with the rest.
 - **Introduction attempts** (when you try to [introduce two friends](friends-and-following.md#connect-dots)) are kept for two days, to enforce the daily limit. Then a daily cleanup deletes them.
 
 The full details are in the [Privacy Policy](https://rsvpw.me/privacy).

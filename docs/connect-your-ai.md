@@ -28,7 +28,7 @@ Searches follow your **IRL only** switch on the River: with it on, online events
 
 - Answer an invite from a friend: I'm in (which also marks you Going), Maybe, or Can't.
 - Mark you Going to an event, or take Going off. We tell your AI to do it only when you ask.
-- Approve or decline a follow request. A declined person isn't told. "Approve all" is only there when the website offers it. With this line on, your AI sees who is asking but not their bio.
+- Approve or decline a follow request. A declined person isn't told. "Approve all" is only there when the website offers it, and your AI shows you exactly who it would approve before it does anything. With this line on, your AI sees who is asking but not their bio.
 - Change your settings, the same ones as your Settings page. The weekly email and IRL only change right away. Anything that changes who sees what (who sees you, who sees your Likes or Going, whether your city shows) is a preview first: your AI is told to show you what would change and wait for your yes. A Public profile and Close friends as an audience are on the paid plan, so a free account's AI can't turn them on.
 
 It can't change anything else, except what you turn on under [Friend groups and invites](#friend-groups-and-invites-paid). Inviting friends to an event is free too, with the same daily limits as the website, if you allow it on the Allow page. It's told to show you who it will invite and wait for your yes.
@@ -113,12 +113,25 @@ If you use Claude Code or another AI that runs in a terminal, you don't need to 
 
 1. Your AI asks for the email on your Google account. Use that email: it's how you'll sign in on the website later.
 2. We email you a code. The subject contains **RSVP w/ me code**, and the code is in the body, never in the subject. It's 6 digits, works once, and expires in 15 minutes. If your AI can read your email, it fetches the code itself. It checks every 30 seconds for up to 5 minutes, so it may say "waiting on the email." If it can't read your email, it asks you to find the message (check spam) and read it the code.
-3. Your AI asks a few questions, one at a time. If you're new: the name you want shown, how visible you want to be (Anonymous, Private or Public), whether you want the weekly email, and whether to show your city. Skip a question and you get the website's defaults: Private, weekly email on, city hidden. Public is on the paid plan, so a free account that picks it is saved as Private and your AI gets your upgrade link. Everyone is then asked what your AI may do: Like events, answer invites and change settings, and send invites to friends. Each one is off unless you say yes. If you already have an account, you're only asked that last part. Your privacy settings aren't touched.
-4. You get a key, shown once, and the exact command to connect it. For Claude Code that's `claude mcp add --transport http rsvpwme https://rsvpw.me/mcp --header "Authorization: Bearer <key>"`. Your AI runs it, with your OK, and checks your Inbox so you can see it work.
+3. **Got a friend's invite link?** Give it to your AI (the one that starts with `rsvpw.me/f/`) and it asks you about it after the code is checked. See [If a friend invited you](#if-a-friend-invited-you) below.
+4. Your AI asks a few questions, one at a time. If you're new: the name you want shown, how visible you want to be (Anonymous, Private or Public), whether you want the weekly email, and whether to show your city. Skip a question and you get the website's defaults: Private, weekly email on, city hidden. Public is on the paid plan, so a free account that picks it is saved as Private and your AI gets your upgrade link. Everyone is then asked what your AI may do: Like events, answer invites and change settings, and send invites to friends. Each one is off unless you say yes. If you already have an account, you're only asked that last part. Your privacy settings aren't touched.
+5. You get a key, shown once, and the exact command to connect it. For Claude Code that's `claude mcp add --transport http rsvpwme https://rsvpw.me/mcp --header "Authorization: Bearer <key>"`. Your AI runs it, with your OK, and checks your Inbox so you can see it work. If you're new, you also get a welcome: a little RSVP w/ me mark made of `#` characters (teal and magenta, if your terminal does color), "Welcome to RSVP w/ me", "You're in, (your name)." and something to ask first. If you already had an account, it's one line: a welcome back.
 
 A new account is free, like any other. The key shows up in Settings → Integrations → **Connect your AI** as **Terminal** with the date. You can keep up to 5 personal keys. If you already have 5, your AI tells you to remove one in Settings first.
 
 **If the email says to sign in with Google first:** your account's last Google sign-in is more than 90 days old. Sign in with Google on rsvpw.me once, then ask your AI to try again. If the email says "We couldn't do this for this address," your AI can't connect that address. Questions? [support@rsvpw.me](mailto:support@rsvpw.me).
+
+### If a friend invited you
+
+If a friend sent you their invite link, give it to your AI when you sign up. Your AI sends it along with the code from your email, and then asks you one question in our words. Your answer does what it would on the website:
+
+- **New account:** yes sends that friend a follow request. If they'd already approved you, you follow them right away.
+- **Account you already have:** you're offered the ordinary **Follow**.
+- **Anonymous account:** your AI tells you "You're anonymous. Following shows your name to (your friend)," and "To stay hidden, say no."
+- **Free account:** your AI tells you the follow counts toward the 3 people you can follow.
+- **No, or no answer:** nothing happens. Nothing is sent to your friend.
+
+If the link doesn't work anymore, you aren't asked anything and nothing changes.
 
 ### If you didn't ask for a code
 
