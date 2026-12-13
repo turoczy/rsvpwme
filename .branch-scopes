@@ -1,2 +1,3 @@
 rsvp-skill/skills  # docs/still-going: the MCP skill documents the same release's new answer_still_going tool and inbox items (Rick 2026-12-08 review, item 6)
 rsvp-skill/scripts  # docs-friendly-signup: the zip must ship the skill mark asset (Rick 2026-12-12: "Any time people invoke /rsvp you get the ascii art")
+rsvp-skill  # docs-friendly-signup: rsvp-skill/README.md must say the skill now ships the mark assets (preflight R2-HELLO-3)
