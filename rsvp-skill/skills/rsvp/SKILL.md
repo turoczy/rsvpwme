@@ -27,7 +27,7 @@ Every time this skill runs, the very first thing you show, before any words, ans
 
 If the terminal is narrower than 54 columns, show `* . ##  ## . *  RSVP w/ me` instead. Narrower than 26, put `RSVP w/ me` on the line under `* . ##  ## . *`.
 
-Then carry on. Decide first whether this run will sign them up or sign them in (the section below). If it will, don't print this mark: the hello is the first mark, so it isn't shown twice. If the hello request fails, show this mark (or the one-line one) first anyway: art always comes first.
+Then carry on. Decide first whether this run will sign them up or sign them in (the section below: the RSVP w/ me tools aren't in your tool list, or they asked to sign up or connect). If it will, don't print this mark: the hello is the first mark, so it isn't shown twice. If the hello request fails, show the one-line mark first anyway: art always comes first. If you only find out later (a tool says the connection is gone), you've already shown the mark: in the sign-up flow, show the hello's words but skip its art.
 
 ## Before you start
 
