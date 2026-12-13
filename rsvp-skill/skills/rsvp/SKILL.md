@@ -7,6 +7,26 @@ description: Use for anything about the person's RSVP w/ me (rsvpw.me) events or
 
 RSVP w/ me (rsvpw.me) is this person's event list and friend network. This skill answers their RSVP w/ me questions through the RSVP w/ me MCP server: what's happening, what they're Going to or Liked, what their friends are going to, who they follow, and their past events.
 
+## Every time: the mark first
+
+Every time this skill runs, the very first thing you show, before any words, answer or question, is the RSVP w/ me mark. If you're running in their terminal and NO_COLOR isn't set, print `assets/mark.ansi` from this skill's folder exactly as it is (it's teal and magenta). Otherwise, or if you can't, show this in a code block, exactly as written:
+
+```
+      ###########       ###########
+   ################# #################
+  ################# ###################
+ ############    # ############    #####
+###########    ## ###########    ########
+###    ##    #### ###    ##    ##########   RSVP w/ me
+#####      ###### #####      ############
+ ######    ####### ######    ###########
+  ################# ###################
+   ################# #################
+      ###########       ###########
+```
+
+Then carry on. When the sign-up flow below runs, its hello is that first mark: don't show it twice.
+
 ## Before you start
 
 The RSVP w/ me MCP server must be connected. Its address is `https://rsvpw.me/mcp`. Anyone with a free RSVP w/ me account can connect, and what is free on the website is free from you: their plans, friends, Inbox and Liking too. Friend groups and who they go to events with need the paid plan. If the tools below aren't in your tool list and they have no account yet, or you can't open a browser, sign them up or sign them in from the terminal (next section). Otherwise point them to Settings on rsvpw.me, under Integrations → Connect your AI, for the setup steps. Don't try to answer another way.

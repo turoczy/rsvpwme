@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Build dist/rsvp-skill.zip from skills/rsvp/SKILL.md.
+"""Build dist/rsvp-skill.zip from skills/rsvp/ (SKILL.md + assets/).
 
 The zip holds one folder, rsvp/, with SKILL.md inside it (the layout
-Claude.ai's skill upload expects). It is deterministic: fixed timestamps,
-fixed permissions, no compression, so the same SKILL.md always gives the
-same zip bytes.
+Claude.ai's skill upload expects), plus rsvp/assets/ (the mark the skill
+shows first every time, Rick 2026-12-12: "Any time people invoke /rsvp you
+get the ascii art"). It is deterministic: fixed timestamps, fixed
+permissions, no compression, files in sorted order, so the same inputs
+always give the same zip bytes.
 
 Usage: python3 scripts/build_zip.py [--check]
   --check  exit 1 if dist/rsvp-skill.zip is missing or out of date.
@@ -16,24 +18,44 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILL = ROOT / "skills" / "rsvp" / "SKILL.md"
+ASSETS = ROOT / "skills" / "rsvp" / "assets"
 OUT = ROOT / "dist" / "rsvp-skill.zip"
 FIXED_TIME = (1980, 1, 1, 0, 0, 0)
 
 
-def build(skill_bytes: bytes) -> bytes:
+def _dir(z, name):
+    folder = zipfile.ZipInfo(name, FIXED_TIME)
+    folder.external_attr = (0o40755 << 16) | 0x10
+    z.writestr(folder, b"")
+
+
+def _file(z, name, data):
+    entry = zipfile.ZipInfo(name, FIXED_TIME)
+    entry.external_attr = 0o100644 << 16
+    z.writestr(entry, data)
+
+
+def build(skill_bytes: bytes, assets: dict | None = None) -> bytes:
+    """assets: {filename: bytes} for rsvp/assets/ (sorted for stable bytes)."""
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_STORED) as z:
-        folder = zipfile.ZipInfo("rsvp/", FIXED_TIME)
-        folder.external_attr = (0o40755 << 16) | 0x10
-        z.writestr(folder, b"")
-        entry = zipfile.ZipInfo("rsvp/SKILL.md", FIXED_TIME)
-        entry.external_attr = 0o100644 << 16
-        z.writestr(entry, skill_bytes)
+        _dir(z, "rsvp/")
+        _file(z, "rsvp/SKILL.md", skill_bytes)
+        if assets:
+            _dir(z, "rsvp/assets/")
+            for name in sorted(assets):
+                _file(z, f"rsvp/assets/{name}", assets[name])
     return buf.getvalue()
 
 
+def _read_assets() -> dict:
+    if not ASSETS.is_dir():
+        return {}
+    return {p.name: p.read_bytes() for p in ASSETS.iterdir() if p.is_file()}
+
+
 def main() -> int:
-    data = build(SKILL.read_bytes())
+    data = build(SKILL.read_bytes(), _read_assets())
     if "--check" in sys.argv[1:]:
         if not OUT.exists() or OUT.read_bytes() != data:
             print(f"{OUT.relative_to(ROOT)} is out of date. Run scripts/build_zip.py.")
