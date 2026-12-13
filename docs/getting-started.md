@@ -26,6 +26,18 @@ There's a search box at the top too. It looks through events, venues, topics and
 
 Want to narrow things down by topic? Click a tag on any event. Signed out, you can look at one tag at a time. Sign in to combine them, like AI and startups together.
 
+## Saved searches (paid)
+
+Narrow the River down (search for something, pick tags, or click Free or Online) and a paid account gets **Save this search** right under it. It fills in a name for you. Change it if you like, then click **Save**.
+
+Your saved searches show up there as buttons. Click one to run it again.
+
+- **Make default** makes it your default view. The **River** link at the top then opens on it, with "Showing your default" and its name. **Show all events** is right there when you want everything. Click **Default ✓** to go back to no default.
+- **×** deletes it.
+- Up to 20 saved searches. Each keeps your search words, tags, the Free filter, and Near or Online if you picked one. It doesn't keep dates.
+
+On a free account, a narrowed River says "Save searches like this one and make one your default view. That's a paid feature." See [Free vs paid](free-vs-paid.md).
+
 Signed out, you can load up to 20 pages a minute. Past that, you'll see "You've loaded a lot of pages in the last minute." Wait a minute, or sign in: the 20-a-minute limit doesn't apply once you're signed in.
 
 **Settings** is behind your picture in the top corner. If that opens your profile, click **⚙️ Settings** there.
