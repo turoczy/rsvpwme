@@ -19,6 +19,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SKILL = ROOT / "skills" / "rsvp" / "SKILL.md"
 ASSETS = ROOT / "skills" / "rsvp" / "assets"
+# Only these files ship (preflight R2-HELLO-1: never whatever happens to be on
+# disk, e.g. a .DS_Store or an .agent-backup).
+ASSET_NAMES = ("mark.ansi", "mark.txt")
 OUT = ROOT / "dist" / "rsvp-skill.zip"
 FIXED_TIME = (1980, 1, 1, 0, 0, 0)
 
@@ -49,9 +52,13 @@ def build(skill_bytes: bytes, assets: dict | None = None) -> bytes:
 
 
 def _read_assets() -> dict:
-    if not ASSETS.is_dir():
-        return {}
-    return {p.name: p.read_bytes() for p in ASSETS.iterdir() if p.is_file()}
+    out = {}
+    for name in ASSET_NAMES:
+        p = ASSETS / name
+        if p.is_symlink() or not p.is_file():
+            raise SystemExit(f"missing or not a plain file: {p.relative_to(ROOT)}")
+        out[name] = p.read_bytes()
+    return out
 
 
 def main() -> int:

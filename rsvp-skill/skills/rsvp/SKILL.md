@@ -25,7 +25,7 @@ Every time this skill runs, the very first thing you show, before any words, ans
       ###########       ###########
 ```
 
-If the terminal is narrower than 41 columns, show `* . ##  ## . *  RSVP w/ me` instead.
+If the terminal is narrower than 41 columns, show `* . ##  ## . *  RSVP w/ me` instead. Narrower than 26, put `RSVP w/ me` on the line under `* . ##  ## . *`.
 
 Then carry on. When the sign-up flow below runs, its hello is that first mark: don't show it twice.
 
