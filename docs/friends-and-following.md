@@ -13,6 +13,8 @@ A couple of things about requests:
 - If they decline, nobody tells you. You just can't send them another request for 30 days.
 - A request to a free account that nobody answers goes away after 14 days.
 
+If you've connected an AI and allowed it to follow people, you can ask it to follow or unfollow someone by their @handle, with the same rules, up to 5 people a day (20 a week, 50 a month). See [Connect your AI](connect-your-ai.md#what-it-can-do).
+
 ## Follow requests
 
 When someone wants to follow you, it lands in your [Inbox](inbox-and-weekly-email.md) under **Invites**, along with friends' event invites and introductions. You can **Approve** or **Decline**. Declining is quiet. They aren't told.
