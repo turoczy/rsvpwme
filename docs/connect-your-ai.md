@@ -4,6 +4,8 @@ You can connect an AI assistant like Claude or ChatGPT to RSVP w/ me, then just 
 
 It connects through what's called an MCP server, a standard way for AI apps to plug into other services. Ours lives at `https://rsvpw.me/mcp`. You don't need an API key or a password. When you connect, an rsvpw.me page opens. Sign in there with Google and click **Allow**.
 
+**Not sure how to set it up?** Point your AI at `rsvpw.me/mcp` (or just `rsvpw.me`) and ask it to read the page. It gets plain next steps for signing up or connecting, in text. Once it's connected, it can check what it's allowed to do the same way. If you open that address in a browser, nothing looks different.
+
 **Setup steps for each app** (Claude, ChatGPT, Claude Code, Gemini CLI) are on the [front page of this repo](../README.md). Your Settings page also has the address and a copy button: Settings → Integrations → **Connect your AI**.
 
 Look for the **Pro tip** cards on the River, event pages and My events. Until you've connected an AI, the card has a short message you can copy and paste into it to get set up, plus a button to connect. Once you're connected, it first offers a message that installs the RSVP w/ me skill, then a different question to ask your AI each time you visit. Click **Copy** to grab just the text in the box. On an event page it includes the event's name and link. Close any card with ×.
@@ -37,7 +39,7 @@ Searches follow your **IRL only** switch on the River: with it on, online events
 
 **Following people, if you allow it.** The Allow page has its own line for this too, off unless you say yes: **Follow people for you.** With it, your AI can follow or unfollow someone by their @handle, the same as **Follow** on their profile (see [Following someone](friends-and-following.md#following-someone)). The website's rules apply: someone who approves follows gets a request, and a free account can follow up to 3 people, so past that your AI gets a short note with the upgrade link and nothing changes. Your AI can follow at most 5 people a day, 20 a week and 50 a month; follows you make on the website don't count, and unfollowing always works. We tell your AI to do it only when you ask. Connections made before this existed don't have it. Disconnect and reconnect the app to allow it.
 
-It can't change anything else, except what you turn on under [Friend groups and invites](#friend-groups-and-invites-paid). Inviting friends to an event is free too, with the same daily limits as the website, if you allow it on the Allow page. It's told to show you who it will invite and wait for your yes.
+It can't change anything you haven't allowed: not your account, and not anything beyond the lines above and what you turn on under [Friend groups and invites](#friend-groups-and-invites-paid). Inviting friends to an event is free too, with the same daily limits as the website, if you allow it on the Allow page. It's told to show you who it will invite and wait for your yes.
 
 **Paid:** it can also see which friends you most often say you're Going to the same events with, manage your friend groups, and get similar events ranked the way the event page ranks them, with why each one is there and which friends are going (same rule: only what each friend lets you see).
 
