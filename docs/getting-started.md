@@ -34,7 +34,7 @@ Your saved searches show up there as buttons. Click one to run it again.
 
 - **Make default** makes it your default view. The **River** link at the top then opens on it, with "Showing your default" and its name. **Show all events** is right there when you want everything. Click **Default ✓** to go back to no default.
 - **×** deletes it.
-- Up to 20 saved searches. Each keeps your search words, tags, the Free filter, and Near or Online if you picked one. It doesn't keep dates.
+- Up to 20 saved searches. Each keeps your search words, tags, the Free filter, and Near or Online if you picked one. Saved from a city's page, it keeps that city. It doesn't keep dates.
 
 On a free account, a narrowed River says "Save searches like this one and make one your default view. That's a paid feature." See [Free vs paid](free-vs-paid.md).
 
