@@ -69,6 +69,8 @@ On the lists you mute from, they don't vanish. Your friends in Settings and your
 
 To undo it, click **Unmute** on their row, on their profile, or in Settings → Privacy & people under **Muted users**.
 
+If you've connected an AI and allowed it to mute and unmute your friends, you can ask it to do this for you, for friends only. See [Connect your AI](connect-your-ai.md#what-it-can-do).
+
 ## Close friends (paid)
 
 Click **☆ Close friend** on a friend to see the events they're going to sooner. On My events, under **Events with friends** and **Later with friends**, an event a close friend is going to moves up when the same number of friends are going. It also gets a **★ Close friend** tag, and a ring around their face. The tag and ring show only on your own pages. And in your weekly email's friends' picks, what they're going to comes first. Only you see the list. If you use Close friends for who sees your Likes or Going, the people on it can tell. Star them on their profile or on your friends page. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
