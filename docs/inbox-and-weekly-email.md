@@ -14,6 +14,7 @@ Invites, follow requests, and anything else that needs you. Click **Inbox** at t
   - "Stephen followed you," with a **Follow back** button. Follow back and you're friends.
   - "You and Stephen are now friends."
   - "Stephen joined through your invite link," with **Review request** if you haven't answered yet.
+  - "Stephen asked to follow you · You approved it Dec 12, 5:46pm." A follow request you approved stays here as a record, already read, so it never adds to your count. Your AI sees the same line in your Inbox. A request you declined leaves nothing behind. The line goes away if Stephen unfollows, you block him, or his account is deleted.
   - "Stephen used your invite and is going to Tuesday Trivia."
   - "Stephen can't make it to Tuesday Trivia now." A drop-out alert, on a paid account: a friend took Going off something you're both going to, before it started. You get it only if you're still going and **Tell me when friends drop out** (Settings → Privacy & people) includes them: All friends (the default), Close friends (a friend you invited to that event counts), or No one. It goes away if they say Going again. Taking Going off and on again within an hour doesn't send another one.
 
