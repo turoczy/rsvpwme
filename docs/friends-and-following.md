@@ -44,6 +44,31 @@ The search box at the top finds people with an @handle, unless they've opted out
 - Click a friend to see what they're going to. That works even when they're on a free account with no @handle: you get a private page for them that only you can open. You see their Likes and Going unless they've changed **Who sees my Likes** or **Who sees when I'm Going**. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
 - Your friends are also listed in Settings → Privacy & people, each with a **Block**. Block anyone to end it. They won't be told.
 
+## Muting someone
+
+Mute is the quiet version of Block. You stop seeing someone's stuff without blocking them. They aren't told.
+
+Open their profile and click **Mute**. It's on profiles with an @handle. A friend's private page doesn't have it.
+
+No @handle? No problem. You can mute anyone from your lists too. **Mute** sits next to **Block** on your friends in Settings → Privacy & people, and on followers with no public profile in your followers list.
+
+While someone is muted:
+
+- They're left out of your friends: Top 8, All friends, Events with friends, the invite and friend pickers, and the friends part of your weekly email.
+- They don't show up in the people lists you see: who's going to an event, other people's followers and following, your own Following tab, and people search.
+- Their event invites and notices (new followers, requests you approved) don't show up in your Inbox.
+- Nobody can introduce the two of you with Connect dots.
+- Neither of you gets a drop-out alert when the other drops out of an event.
+
+Muting doesn't unfollow anyone.
+
+On the lists you mute from, they don't vanish. Your friends in Settings and your own Followers and All tabs keep their row right where it was, marked **Muted**, with **Unmute** where **Mute** was. Each list adds one line underneath so you know how it counts:
+
+- **Your friends** in Settings: muted friends aren't counted in the number.
+- **Followers** and **All**: muted accounts still count in your Followers and Following numbers.
+
+To undo it, click **Unmute** on their row, on their profile, or in Settings → Privacy & people under **Muted users**.
+
 ## Close friends (paid)
 
 Click **☆ Close friend** on a friend to see the events they're going to sooner. On My events, under **Events with friends** and **Later with friends**, an event a close friend is going to moves up when the same number of friends are going. It also gets a **★ Close friend** tag, and a ring around their face. The tag and ring show only on your own pages. And in your weekly email's friends' picks, what they're going to comes first. Only you see the list. If you use Close friends for who sees your Likes or Going, the people on it can tell. Star them on their profile or on your friends page. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).

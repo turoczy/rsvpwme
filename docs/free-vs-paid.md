@@ -15,7 +15,9 @@ The paid plan is called **Attendee**. It's $9.99 + tax, one time. Pay once. That
 | Follow people | Up to 3. New members who join through your invite link don't use a spot. | As many as you like |
 | New followers | You approve each one | A public page can auto-approve |
 | Invite friends to events | ✓ 10 a day | ✓ 30 a day |
+| Mute or Block someone | ✓ | ✓ |
 | Follow event tags | | ✓ |
+| Saved searches, and a default River view | | ✓ |
 | Close friends | | ✓ |
 | Friend groups, and suggested groups | | ✓ |
 | Similar events at the bottom of an event page | Blurred cards, with an upgrade prompt | ✓ Real cards, friends first |

@@ -2,9 +2,9 @@
 
 How to use [RSVP w/ me](https://rsvpw.me): every event you care about, in one place, so you can see which of your friends are going.
 
-1. [Getting started](getting-started.md): signing in, the River, Like and Going, picking your place
+1. [Getting started](getting-started.md): signing in, the River, saved searches, Like and Going, picking your place
 2. [Your profile and privacy](profile-and-privacy.md): Private, Anonymous and Public, and who sees what
-3. [Friends and following](friends-and-following.md): follows, friends, follow requests, Close friends and Connect dots
+3. [Friends and following](friends-and-following.md): follows, friends, follow requests, muting, Close friends and Connect dots
 4. [Inviting people](inviting.md): your invite link, and inviting friends to an event
 5. [Your Inbox, the weekly email and notifications](inbox-and-weekly-email.md): notifications are paid
 6. [Adding events](adding-events.md) (paid)

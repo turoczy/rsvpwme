@@ -4,6 +4,14 @@ We keep an eye on a set list of calendars and groups, so the River keeps growing
 
 On a free account, My events shows "Want to add events to the list? Upgrade" instead. See [Free vs paid](free-vs-paid.md).
 
+## The Add event button
+
+There's a **+ Add event** button at the top of every page, and an **Add an event** link at the bottom.
+
+- **Paid:** it opens **Add an event**. Paste the link and click **Add**. No link? Click **No link? Add it by hand**.
+- **Free:** it shows "Want to add events to the list?" with an **Upgrade** link.
+- **Signed out:** it asks you to sign in first.
+
 ## Paste a link
 
 At the top of **My events**, paste any event link (Luma, Meetup, Eventbrite, Partiful, or any event page) and click **Add**.
