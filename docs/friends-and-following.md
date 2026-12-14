@@ -50,6 +50,8 @@ Mute is the quiet version of Block. You stop seeing someone's stuff without bloc
 
 Open their profile and click **Mute**. It's on profiles with an @handle. A friend's private page doesn't have it.
 
+No @handle? No problem. You can mute anyone from your lists too. **Mute** sits next to **Block** on your friends in Settings → Privacy & people, on followers with no public profile in your followers list, and on new-follower notices in your Inbox.
+
 While someone is muted:
 
 - They're left out of your friends: Top 8, All friends, Events with friends, the invite and friend pickers, and the friends part of your weekly email.
