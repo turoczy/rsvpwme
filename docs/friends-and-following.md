@@ -107,7 +107,7 @@ Tags are the topic chips on an event. Following one is part of a paid account.
 
 - **To follow:** hit **Follow #tag** on a tag's page on the River, or the small **+** next to a tag chip on an event's page. A free account that tries lands on the upgrade page.
 - **To see or undo them:** Settings → Privacy & people → **Tags you follow**. Click the ✕ to unfollow. Unfollowing always works.
-- Your AI can see which tags you follow. See [Connect your AI](connect-your-ai.md).
+- Your AI can see which tags you follow. If you allowed it to follow and unfollow tags, you can ask it to do this for you, with the same rules: following a new tag is paid, unfollowing is free. See [Connect your AI](connect-your-ai.md#what-it-can-do).
 
 ## Paid check
 
