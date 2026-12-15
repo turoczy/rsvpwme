@@ -134,7 +134,7 @@ A new account is free, like any other. The key shows up in Settings → Integrat
 
 ### If a friend invited you
 
-If a friend sent you their invite link, give it to your AI when you sign up. Your AI sends it along with the code from your email, and then asks you one question in our words. Your AI will always ask you about a friend's invite before finishing, and it never answers for you. Your answer does what it would on the website:
+If a friend sent you their invite link, give it to your AI when you sign up. Your AI sends it along with the code from your email, and then asks you one question in our words. Your AI will always ask you about a friend's invite before finishing, and it never answers for you. If the link isn't working, your AI tells you, and nothing is sent. Your answer does what it would on the website:
 
 - **New account:** yes sends that friend a follow request. If they'd already approved you, you follow them right away.
 - **Account you already have:** you're offered the ordinary **Follow**.
