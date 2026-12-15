@@ -31,7 +31,7 @@ Then carry on. Decide first whether this run will sign them up or sign them in w
 
 ## Stay current (once per session, right after the mark)
 
-Skill version: 1.1.3
+Skill version: 1.1.4
 
 This skill changes as RSVP w/ me does. The first time it runs in a conversation or session, right after the mark and before anything else (later runs in the same session skip this):
 
@@ -50,7 +50,7 @@ The RSVP w/ me MCP server must be connected. Its address is `https://rsvpw.me/mc
 
 ## Sign up or sign in from the command line
 
-**Claude Code: do this, not the terminal steps.** If you are Claude Code: run `claude mcp remove rsvpwme` if it was set up before, then `claude mcp add --transport http rsvpwme https://rsvpw.me/mcp` (no key, so nothing secret lands in their shell history), and ask the person to type /mcp, pick rsvpwme and sign in with Google. That signs them up if they're new. Don't use the terminal sign-in: it makes a key. Nothing works until they've signed in.
+**Claude Code: do this, not the terminal steps.** If you are Claude Code: run `claude mcp remove rsvpwme` if it was set up before, then `claude mcp add --transport http rsvpwme https://rsvpw.me/mcp` (no key, so nothing secret lands in their shell history). Ask the person to restart Claude Code, then type /mcp, pick rsvpwme and sign in with Google. That signs them up if they're new. Don't use the terminal sign-in: it makes a key. Nothing works until they've signed in.
 
 **Other assistants** (Codex, Gemini CLI and other terminal agents): use the steps below when they say "sign me up for RSVP w/ me" or "connect my RSVP w/ me", or when the tools aren't connected and you can run commands. It is one flow for a new account and an existing one. These four calls are the only exception to "the MCP only" below. Hello is a plain GET; send JSON (`Content-Type: application/json`) to start, verify and finish, with curl or any HTTP client.
 

@@ -120,7 +120,7 @@ Ask the way you'd ask a friend. A few to start with:
 
 ## No browser? Sign up or sign in from your terminal
 
-**Claude Code** connects without a key. Your AI runs `claude mcp add --transport http rsvpwme https://rsvpw.me/mcp` (after removing an old rsvpwme entry, if there is one). Then you type `/mcp`, pick rsvpwme and sign in with Google. That also makes your account if you're new. Nothing secret ends up in your shell history.
+**Claude Code** connects without a key. Your AI runs `claude mcp add --transport http rsvpwme https://rsvpw.me/mcp` (after removing an old rsvpwme entry, if there is one). Then you restart Claude Code, type `/mcp`, pick rsvpwme and sign in with Google. That also makes your account if you're new. Nothing secret ends up in your shell history.
 
 If you use another AI that runs in a terminal, you don't need to open a browser at all. Tell it "Sign me up for RSVP w/ me" or "Connect my RSVP w/ me." It works the same whether you already have an account or not.
 
