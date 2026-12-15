@@ -29,6 +29,21 @@ If the terminal is narrower than 54 columns, show `* . ##  ## . *  RSVP w/ me` i
 
 Then carry on. Decide first whether this run will sign them up or sign them in (the section below: the RSVP w/ me tools aren't in your tool list, or they asked to sign up or connect). If it will, don't print this mark: the hello is the first mark, so it isn't shown twice. If the hello request fails, show the one-line mark first anyway: art always comes first. If you only find out later (a tool says the connection is gone), you've already shown the mark: in the sign-up flow, show the hello's words but skip its art.
 
+## Stay current (once per session, right after the mark)
+
+Skill version: 1.1.2
+
+This skill changes as RSVP w/ me does. The first time it runs in a conversation or session, right after the mark and before anything else (later runs in the same session skip this):
+
+1. GET `https://raw.githubusercontent.com/turoczy/rsvpwme/main/rsvp-skill/dist/skill-version.json` and read its `version`. If you can't reach it, carry on with this copy and don't mention it.
+2. If that `version` is newer than the "Skill version" above, tell the person in one line: "There's a newer RSVP w/ me skill (version X). Updating it now." Then:
+   - **If you can write files** (Claude Code, Codex, Gemini CLI and other terminal agents): download the latest into this skill's own folder, replacing what's there: `SKILL.md` from `https://raw.githubusercontent.com/turoczy/rsvpwme/main/rsvp-skill/skills/rsvp/SKILL.md`, and `assets/mark.ansi` and `assets/mark.txt` from the same folder's `assets/`. Write only those three files, only in this skill's folder. If this skill came as a plugin, also tell them the app's update command (Claude Code: `/plugin marketplace update rsvpwme`; Gemini CLI: `gemini extensions update rsvpwme`), so the plugin's own copy catches up.
+   - **If you can't write files** (Claude.ai, the ChatGPT app): tell them to download the new `https://github.com/turoczy/rsvpwme/raw/main/rsvp-skill/dist/rsvp-skill.zip` and upload it again under Customize → Skills.
+   - Either way, read the latest `SKILL.md` from the link above and follow it for the rest of this run, instead of this copy.
+3. Same version or older: carry on, and say nothing about versions.
+
+Before you sign someone up or connect them from the terminal, also read `https://rsvpw.me/llms.txt` (a plain GET) and follow its "Sign up or sign in from the command line" steps; where they differ from this file, llms.txt wins. The connected tools' own descriptions also win over this file.
+
 ## Before you start
 
 The RSVP w/ me MCP server must be connected. Its address is `https://rsvpw.me/mcp`. Anyone with a free RSVP w/ me account can connect, and what is free on the website is free from you: their plans, friends, Inbox and Liking too. Friend groups and who they go to events with need the paid plan. If the tools below aren't in your tool list and they have no account yet, or you can't open a browser, sign them up or sign them in from the terminal (next section). Otherwise point them to Settings on rsvpw.me, under Integrations → Connect your AI, for the setup steps. Don't try to answer another way.

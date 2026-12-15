@@ -48,6 +48,16 @@ The extension adds the skill and the server. Then run `/mcp auth rsvpwme` to sig
 
 Moved to Antigravity CLI? Google's [migration guide](https://antigravity.google/docs/cli/gcli-migration) says `agy plugin import gemini` converts installed Gemini CLI extensions.
 
+## Staying up to date
+
+The skill keeps itself current. The first time it runs in a session, it checks this repo for a newer version. If there is one, it tells you, updates itself where your app lets it write files, and follows the new version right away. In apps that can't write files (Claude.ai, the ChatGPT app), it tells you to download the new [`rsvp-skill.zip`](rsvp-skill/dist/rsvp-skill.zip) and upload it again.
+
+To update a plugin install yourself:
+
+- Claude Code: `/plugin marketplace update rsvpwme`
+- Gemini CLI: `gemini extensions update rsvpwme`
+- Codex: update RSVP w/ me from the Plugins Directory
+
 ## Help
 
 Questions, or trouble connecting? Email [support@rsvpw.me](mailto:support@rsvpw.me).
