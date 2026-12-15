@@ -7,7 +7,7 @@ The paid plan is called **Attendee**. It's $9.99 + tax, one time. Pay once. That
 | | Free | Attendee (paid) |
 |---|---|---|
 | Browse events, Like, mark Going | ✓ | ✓ |
-| "Still going?" the day before, in your Inbox and by email | ✓ | ✓ |
+| "Still going?" the day before, in your Inbox and by email. Your AI can answer it too, if you allow it. | ✓ | ✓ |
 | Get alerts when friends drop out of events | | ✓ |
 | Profile | Private or Anonymous | Public, Private or Anonymous |
 | Your own @handle and public page | | ✓ |
