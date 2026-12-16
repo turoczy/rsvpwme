@@ -10,6 +10,7 @@ Find **Invite your friends** on My events or in Settings → Privacy & people. I
 - On a free account, someone new who joins through your link doesn't count toward the 3 people either of you can follow.
 - Your link doesn't expire. It works until you pause it or get a fresh one.
 - Up to 100 people can join through it a day. After that it reopens at midnight.
+- Connected an AI? Ask it "What's my invite link?" See [Connect your AI](connect-your-ai.md).
 
 **Your QR code:** **My QR code** in the same panel shows your link as a code anyone can scan with their phone camera. On a phone, it's also the QR button at the top of every page, next to your picture. Scanning it asks them to follow you. The middle shows your photo if strangers can see it on your profile, or a plain circle if you're anonymous. **Reset my code** gives you a fresh link, and every printed or shared copy of the old code stops working. If your link has expired, the code shows up dimmed with a **Refresh** button over it. Tap it and you get a new link and its code. If you scan your own code, you see your profile the way a stranger does.
 - **Pause** stops joins for now (**Resume** opens it back up). **Get a fresh link** makes a new one, and the old one stops working.

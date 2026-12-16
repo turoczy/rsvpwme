@@ -18,6 +18,7 @@ Look for the **Pro tip** cards on the River, event pages and My events. Until yo
 - Read these help pages (`get_help`), so you can ask it how something on RSVP w/ me works.
 - See what you see: events you've Liked or are Going to, your past events, who you follow (people and every tag, custom ones too, with friends you've muted marked muted), which friends are going for any dates you name ("Is my friend Stephen going to anything on Friday?"), and your Inbox (invites, follow requests, notifications, introductions, your **Still going?** questions, and drop-out alerts). It sees only what each friend lets you see. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
 - Read your settings: who sees you, who sees your Likes and Going, the weekly email, IRL only and whether your city shows.
+- Give you your [invite link](inviting.md#your-invite-link). Ask "What's my invite link?" It can't make a new one, pause it, or reset it. Do that under **Invite your friends** on My events.
 - Like and un-Like events for you, and answer **Still going?** for you the day before something you're going to (Still going or Can't make it). The Allow page says so when the app asks for it, and you have to say yes. Older connections can't do this. Disconnect and reconnect the app to allow it. Can't make it takes Going off and keeps the Like. The question closes when the event's day arrives.
 
 The small notes your AI can add to an event that mention you or your friends are on the paid plan. A free account's AI gets the event itself.
@@ -99,6 +100,7 @@ Ask the way you'd ask a friend. A few to start with:
 - "Who am I following?"
 - "Like the first two." (after a search, so it knows which ones)
 - "Who can see my Likes?"
+- "What's my invite link?"
 
 **Free, if you allowed changes:**
 
@@ -150,7 +152,7 @@ If the link doesn't work anymore, you aren't asked anything and nothing changes.
 
 ### Your AI starts read only
 
-Unless you pick [terminal only](#stay-in-the-terminal), an AI that signs in from a terminal can only look at first. It can see your events, plans, friends and Inbox, and nothing more. Anything else it asked for waits for your OK: Like events, answer invites, mark you Going, approve follow requests, change your settings, send invites, mute friends, follow tags and people, and manage friend groups (paid plan).
+Unless you pick [terminal only](#stay-in-the-terminal), an AI that signs in from a terminal can only look at first. It can see your events, plans, friends, Inbox, and invite link, and nothing more. Anything else it asked for waits for your OK: Like events, answer invites, mark you Going, approve follow requests, change your settings, send invites, mute friends, follow tags and people, and manage friend groups (paid plan).
 
 We email you with the subject "Your AI is waiting for your OK." It lists what the AI asked for and has a link. The link works for 48 hours.
 
@@ -183,7 +185,7 @@ Someone typed your address, or you got an email that says "Someone asked to conn
 
 We tell you two ways:
 
-- An email with the subject "An AI was connected to your RSVP w/ me account from a terminal." It says someone connected to your account with "an AI app, from a terminal," and what it can see: events, the ones you're Going to or Liked, who you follow, which friends are going, and your Inbox. If that AI asked for more, you get "Your AI is waiting for your OK" instead, or "Your AI can now act on your RSVP w/ me account" if you picked terminal only (see above).
+- An email with the subject "An AI was connected to your RSVP w/ me account from a terminal." It says someone connected to your account with "an AI app, from a terminal," and what it can see: events, the ones you're Going to or Liked, who you follow, which friends are going, your Inbox, and your invite link. If that AI asked for more, you get "Your AI is waiting for your OK" instead, or "Your AI can now act on your RSVP w/ me account" if you picked terminal only (see above).
 - A notice in your Inbox: "An AI was connected from a terminal on (date). Not you?" with a **Remove** button.
 
 If that wasn't you, tap **Remove** on the notice, or go to Settings → Integrations → **Connect your AI** and click **Revoke** on the connection called Terminal. The key stops working right away. A brand new account doesn't get this alert, since nobody had an account to tell, unless you picked [terminal only](#stay-in-the-terminal).

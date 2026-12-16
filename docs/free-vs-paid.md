@@ -28,7 +28,7 @@ The paid plan is called **Attendee**. It's $9.99 + tax, one time. Pay once. That
 | Add events to the site, one at a time | | ✓ |
 | Weekly email | Your week, plus what your friends are going to | Also what your friends Liked |
 | Notifications on your phone or computer | | Friend invites, drop-out alerts, and day-before reminders |
-| Connect your AI | Everything that's free on the website: search events, see your plans, friends and Inbox, Like, and (if you allow it) answer invites, mark Going, approve follow requests, change settings and send event invites. Keep 2 apps connected. Sign up or sign in from a terminal. | Also who you go to events with, and managing friend groups, if you allow it. Keep up to 25 apps connected. |
+| Connect your AI | Everything that's free on the website: search events, see your plans, friends, Inbox, and invite link, Like, and (if you allow it) answer invites, mark Going, approve follow requests, change settings and send event invites. Keep 2 apps connected. Sign up or sign in from a terminal. | Also who you go to events with, and managing friend groups, if you allow it. Keep up to 25 apps connected. |
 | Paid check by your name | | ✓ |
 
 A few early accounts got an @handle before there was a paid plan. They keep it, their page is private, and they show up in people search like a paid account (and can opt out the same way).
