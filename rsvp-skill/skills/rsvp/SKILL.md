@@ -31,7 +31,7 @@ Then carry on. Decide first whether this run will sign them up or sign them in w
 
 ## Stay current (once per session, right after the mark)
 
-Skill version: 1.1.7
+Skill version: 1.1.8
 
 This skill changes as RSVP w/ me does. The first time it runs in a conversation or session, right after the mark and before anything else (later runs in the same session skip this):
 
@@ -99,7 +99,7 @@ Your app may show these names with a prefix (for example `mcp__rsvpwme__search_e
 | What tags can I filter by | `list_tags` |
 | Like or un-Like an event | `set_liked` (only when they ask) |
 | What are my settings, who sees my Likes | `get_my_settings` |
-| What's my invite link | `get_my_invite_link` (only when they ask). Give them the `url`, and say the `note` if there's no link or it's taking a break. It can't make, pause, or replace a link. |
+| What's my invite link | `get_my_invite_link` (only when they ask). Call it with nothing first and ask its question: "Would you like people to be able to follow you on RSVP w/ me?" Then call it again with `let_people_follow` true or false and give them the `url`. Yes is their own invite link. No is the plain site link. Never answer for them. If there's no `url`, say the `note`. It can't make, pause, or replace a link. |
 | Answer an invite from a friend | `answer_invite` (`invite` is the `ref` from `get_my_inbox`, `answer` is `in`, `maybe` or `cant`; only when they tell you which) |
 | Mark me Going, or not | `set_going` (`event_id`, `on`; only when they ask) |
 | Approve or decline a follow request | `answer_follow_request` (`request` is the `ref` from `get_my_inbox`, `approve` true or false; only when they tell you which) |
