@@ -57,7 +57,7 @@ The day before something you're Going to, at 10:30AM your time (your city's time
 
 You don't need to sign in to answer.
 
-- **Still going** opens the event's page. Nothing changes. If you've taken Going off since, and you're signed in, the page says "You're not going to this one anymore." Still nothing changes.
+- **Still going** opens the event's page. If you're signed in, it also clears the same question from your Inbox. If you've taken Going off since, and you're signed in, the page says "You're not going to this one anymore." and nothing changes.
 - **Can't make it** opens the event's page and takes the event off your Going list as the page opens. The page says "Took it off your list. It stays in your Likes." Friends who could see you were going get the usual "can't make it" notice, the same as if you'd tapped the Going button off. Tap it again later (say, after you turned Going back on) and it takes it off again. If the event was merged into another one, **Can't make it** takes Going off the one it was merged into, as long as the question is still open.
 
 Both buttons work only for you, only for that event, and only until the event's day arrives. After that the page says the question has closed, and nothing changes.
