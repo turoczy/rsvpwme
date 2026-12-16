@@ -164,7 +164,7 @@ Not you? Decline, then click **Revoke** on the connection called Terminal in Set
 
 ### Stay in the terminal
 
-If you're signing up from a terminal, or you made your account in one and have never signed in with Google, you get one more choice after you pick what your AI may do:
+If you're signing up from a terminal, or you made your account in one and have never signed in with Google, you get one more choice after you pick what your AI may do. If you picked nothing, you aren't asked:
 
 1. **Wait for my OK by email (recommended).** What you picked waits until you approve it, as above.
 2. **Terminal only: start now.** Your AI can do what you picked right away, on your word. No Google sign-in.
@@ -173,7 +173,7 @@ Your AI has to ask you. If you don't clearly pick 2, it waits.
 
 Pick terminal only and we email you "Your AI can now act on your RSVP w/ me account." It lists what your AI can do and has a **Remove this AI** link. You don't need to sign in to use it, and it works for as long as that AI is connected. There's a notice in your Inbox too. Removing an AI ends its access right away. Your plans and Likes stay.
 
-It covers that one AI. The next one that signs in from a terminal asks you again. If your account has ever signed in with Google, you won't see this choice, since you can approve with Google.
+It covers that one AI. The next one that signs in from a terminal asks you again. If your account has ever signed in with Google, you won't see this choice, since you can approve with Google. Accounts made before we last restored our data don't see it either. If it can't be done, your AI says terminal only isn't available for this account, and what you picked waits for your OK.
 
 ### If you didn't ask for a code
 
