@@ -18,7 +18,7 @@ Look for the **Pro tip** cards on the River, event pages and My events. Until yo
 - Read these help pages (`get_help`), so you can ask it how something on RSVP w/ me works.
 - See what you see: events you've Liked or are Going to, your past events, who you follow (people and every tag, custom ones too, with friends you've muted marked muted), which friends are going for any dates you name ("Is my friend Stephen going to anything on Friday?"), and your Inbox (invites, follow requests, notifications, introductions, your **Still going?** questions, and drop-out alerts). It sees only what each friend lets you see. See [Who sees my Likes and Going](profile-and-privacy.md#who-sees-my-likes-and-going).
 - Read your settings: who sees you, who sees your Likes and Going, the weekly email, IRL only and whether your city shows.
-- Give you your [invite link](inviting.md#your-invite-link). Ask "What's my invite link?" It asks if you'd like people to be able to follow you on RSVP w/ me. Say yes and you get your invite link. Say no and you get the plain site link. It can't make a new one, pause it, or reset it. Do that under **Invite your friends** on My events.
+- Give you your [invite link](inviting.md#your-invite-link). Ask "What's my invite link?" It asks if you'd like people to be able to follow you on RSVP w/ me. Say yes and you get your invite link. Say no and you get the plain site link. Or just say which one you want, for the site or for an event, and it skips the question. An event link that lets people follow you works like [Let them follow me](inviting.md#inviting-friends-to-an-event) on the website. It can't make a new invite link, pause it, or reset it. Do that under **Invite your friends** on My events.
 - Like and un-Like events for you, and answer **Still going?** for you the day before something you're going to (Still going or Can't make it). The Allow page says so when the app asks for it, and you have to say yes. Older connections can't do this. Disconnect and reconnect the app to allow it. Can't make it takes Going off and keeps the Like. The question closes when the event's day arrives.
 
 The small notes your AI can add to an event that mention you or your friends are on the paid plan. A free account's AI gets the event itself.
@@ -101,6 +101,8 @@ Ask the way you'd ask a friend. A few to start with:
 - "Like the first two." (after a search, so it knows which ones)
 - "Who can see my Likes?"
 - "What's my invite link?"
+- "Give me a link to Demo Night that lets people follow me."
+- "Give me a link to RSVP w/ me that doesn't let people follow me."
 
 **Free, if you allowed changes:**
 
