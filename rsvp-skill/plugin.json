@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rsvpwme",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "The rsvp skill and the RSVP w/ me MCP server.",
   "author": {
     "name": "RSVP w/ me",

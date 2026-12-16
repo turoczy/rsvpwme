@@ -127,7 +127,7 @@ If you use another AI that runs in a terminal, you don't need to open a browser 
 1. Your AI says hello with the RSVP w/ me mark first, before anything else (a one-line mark in a narrow terminal; teal and magenta, if your terminal does color). Then it asks for the email on your Google account. Use that email: it's how you'll sign in on the website later.
 2. We email you. Usually it's a code: the subject contains **RSVP w/ me code**, and the code is in the body, never in the subject. It's 6 digits, works once, and expires in 15 minutes. If we can't send a code, the email is "Sign in to RSVP w/ me" or "About your RSVP w/ me request" (see below). If your AI can read your email, it fetches the code itself. It checks every 30 seconds for up to 5 minutes, so it may say "waiting on the email." If it can't read your email, it asks you to find the message (check spam) and read it the code.
 3. **Got a friend's invite link?** Give it to your AI (the one that starts with `rsvpw.me/f/`) and once the code checks out, it tells you who sent it (their name in quotes, then their @handle if they have one). It asks you about the invite last, after the other questions, and your AI can't finish setting you up until you answer. See [If a friend invited you](#if-a-friend-invited-you) below.
-4. Your AI asks a few questions, one at a time. If you're new: the name you want shown, how visible you want to be (Anonymous, Private or Public), whether you want the weekly email, and whether to show your city. Skip a question and you get the website's defaults: Private, weekly email on, city hidden. Public is on the paid plan, so a free account that picks it is saved as Private and your AI gets your upgrade link. Everyone is then asked what your AI may do, all in one question: Like events, answer invites and change settings, send invites to friends, mute friends, follow and unfollow tags, follow people, and manage friend groups (paid plan only). Each one is still off unless you name it; a plain "yes" gets you asked which ones. What you pick is only a request. See [Your AI starts read only](#your-ai-starts-read-only). If you already have an account, you're only asked that last part. Your privacy settings aren't touched.
+4. Your AI asks a few questions, one at a time. If you're new: the name you want shown, how visible you want to be (Anonymous, Private or Public), whether you want the weekly email, and whether to show your city. Skip a question and you get the website's defaults: Private, weekly email on, city hidden. Public is on the paid plan, so a free account that picks it is saved as Private and your AI gets your upgrade link. Everyone is then asked what your AI may do, all in one question: Like events, answer invites and change settings, send invites to friends, mute friends, follow and unfollow tags, follow people, and manage friend groups (paid plan only). Each one is still off unless you name it; a plain "yes" gets you asked which ones. What you pick waits for your OK, unless you choose to [stay in the terminal](#stay-in-the-terminal). See [Your AI starts read only](#your-ai-starts-read-only). If you already have an account, you're only asked that last part. Your privacy settings aren't touched.
 5. You get a key, shown once. The key starts read only. With your OK, your AI puts the address (`https://rsvpw.me/mcp`) and the header `Authorization: Bearer <key>` into your app's own MCP settings. It never puts the key in a command line, where your shell history would keep it, and never saves it to a file. If you're new, you get a quick welcome: a one-line burst with "Welcome to RSVP w/ me" and "You're in, (your name)." Then your AI offers to look at what's coming up this week, and only looks if you say yes. If you already had an account, it's one line, a welcome back, and your AI checks your Inbox so you can see it work. Your AI also tells you what works now and what's waiting for your OK.
 
 A new account is free, like any other. If you made your account only from a terminal, you add Google later by signing in with Google at the same address. The key shows up in Settings → Integrations → **Connect your AI** as **Terminal** with the date. You can keep up to 5 personal keys. If you already have 5, your AI tells you to remove one in Settings first.
@@ -162,6 +162,19 @@ Not you? Decline, then click **Revoke** on the connection called Terminal in Set
 
 **Skip the question for the things you trust.** In Settings → Integrations → **Connect your AI** there's a section called **When an AI signs in from a terminal**. Each thing your AI can ask for has a box: **Allow without asking me**. Tick a box and an AI that signs in from a terminal gets that ability right away. We still email you to say what it got. Turning a box on needs a recent Google sign-in. Turning one off doesn't.
 
+### Stay in the terminal
+
+If you're signing up from a terminal, or you made your account in one and have never signed in with Google, you get one more choice after you pick what your AI may do:
+
+1. **Wait for my OK by email (recommended).** What you picked waits until you approve it, as above.
+2. **Terminal only: start now.** Your AI can do what you picked right away, on your word. No Google sign-in.
+
+Your AI has to ask you. If you don't clearly pick 2, it waits.
+
+Pick terminal only and we email you "Your AI can now act on your RSVP w/ me account." It lists what your AI can do and has a **Remove this AI** link. You don't need to sign in to use it, and it works for as long as that AI is connected. There's a notice in your Inbox too. Removing an AI ends its access right away. Your plans and Likes stay.
+
+It covers that one AI. The next one that signs in from a terminal asks you again. If your account has ever signed in with Google, you won't see this choice, since you can approve with Google.
+
 ### If you didn't ask for a code
 
 Someone typed your address, or you got an email that says "Someone asked to connect an AI to your RSVP w/ me account from a terminal." Don't use the code, and nothing changes. The code does nothing unless it's entered. A new account isn't made from a code that's never used.
@@ -173,7 +186,7 @@ We tell you two ways:
 - An email with the subject "An AI was connected to your RSVP w/ me account from a terminal." It says someone connected to your account with "an AI app, from a terminal," and what it can see: events, the ones you're Going to or Liked, who you follow, which friends are going, and your Inbox. If that AI asked for more, you get "Your AI is waiting for your OK" instead (see above).
 - A notice in your Inbox: "An AI was connected from a terminal on (date). Not you?" with a **Remove** button.
 
-If that wasn't you, tap **Remove** on the notice, or go to Settings → Integrations → **Connect your AI** and click **Revoke** on the connection called Terminal. The key stops working right away. A brand new account doesn't get this alert, since nobody had an account to tell.
+If that wasn't you, tap **Remove** on the notice, or go to Settings → Integrations → **Connect your AI** and click **Revoke** on the connection called Terminal. The key stops working right away. A brand new account doesn't get this alert, since nobody had an account to tell, unless you picked [terminal only](#stay-in-the-terminal).
 
 If an account was made from a terminal and you then sign in with Google for the first time, we send the same email and Inbox notice for each AI key on that account that still works, so you can remove any you don't know about.
 
