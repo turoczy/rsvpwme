@@ -117,6 +117,7 @@ The people you follow can always see your name. So can people you ask to follow:
 Private and Anonymous close your profile, but some people still see some of it. A few examples:
 
 - Anyone with your invite link sees your name, photo and @handle (if you have one), and so does the preview when the link is pasted into a chat.
+- If you make an account from someone's invite link, they see your name, photo and @handle (if you have one) and how you answered, in their Inbox, whatever you answer. If you're Anonymous, they see your name only.
 - Anyone who opens an event you shared with **Let them follow me** checked (it starts checked) sees your name. Signed out, they also see whether you're going, liked it or are interested.
 - People you invite by email see your name in the email.
 

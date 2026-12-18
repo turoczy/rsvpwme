@@ -11,9 +11,11 @@ You get two choices:
 - **Let Sam know if you're going** starts the sign-up. Pick this one if you'd like Sam to know you're coming.
 - **Just looking for now** closes the box so you can read about the event first.
 
+The box says it up front: "Free. Private by default. Sam will see that you made an account from their link, whatever you answer."
+
 Picked Just looking, then tapped **Going** or the heart? The box comes back. That's on purpose. Signing up from the box is what keeps your friend's invite attached. Sign in some other way and the invite gets left behind.
 
-If your friend sent a link to RSVP w/ me itself, not to one event, you'll see a welcome page instead. Tap **Sign in with Google to join**.
+If your friend sent a link to RSVP w/ me itself, not to one event, you'll see a welcome page instead. Tap **Sign in with Google to join**. The page tells you before you do that your friend will see you made an account from their link, whatever you answer.
 
 ## 2. Sign in with Google
 
@@ -25,7 +27,7 @@ RSVP w/ me will never ask for your Google password. If a page asks for it, it is
 
 Next you'll see "Follow Sam?" Tap **Send follow request**.
 
-Once Sam approves it and follows you back, you're friends. That's what lets you see each other's plans. Nobody is added to anyone's list without saying yes. If Sam doesn't get to it within 14 days, the request expires.
+Once Sam approves it and follows you back, you're friends. That's what lets you see each other's plans. Nobody is added to anyone's list without saying yes. Sam sees that you made an account from the link either way, and this screen says so too. If Sam doesn't get to it within 14 days, the request expires.
 
 Joined from an event? That event's page says "Your request is with @sam. Once they say yes, you'll see where they're headed." Until the event is over, it adds: "While you wait, Like this event to keep it on your list. A Like doesn't commit you to anything." The note goes away once Sam answers.
 
