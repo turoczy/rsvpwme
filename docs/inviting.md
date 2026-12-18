@@ -31,6 +31,8 @@ Click **Invite** on an event in the River, or **Invite friends** on the event's 
 - **Invite friends on RSVP w/ me** (click to open it). Type @ and a friend's name. Friends are people you follow who follow you back. Up to 10 friends at a time, and 10 a day on a free account (30 a day on a paid one). More on that under [Limits](#limits). Paid accounts can also pick a group (see [Friend groups](#friend-groups-paid)). They'll see it on their page and in their Inbox, and can answer I'm in, Maybe or Can't. **I'm in** marks them Going. Only you see their answers, in your Inbox under **Invites**. On the event's own page, friends who Liked it are listed first, marked "Liked it." Friends who are already Going can't be picked, and ones you already invited are marked "Invited," so nobody gets invited twice.
 - **Invite by email** (click to open it). Up to 10 addresses a day. We email each one the event and don't keep the address.
 
+No friends to pick yet? The sheet says "In-app invites go to friends, people you follow who follow you back. Copy link works for anyone." After you send invites, a note says "They'll see it in their Inbox, and you'll see their answer in yours."
+
 Here's what that looks like. There's a Thursday happy hour you're Going to and you'd rather not walk in alone. Click **Invite**, open **Invite friends on RSVP w/ me**, type @ and start typing Stephen, pick your friend Stephen and click **Send invites**. Stephen sees "(your name) invited you" on his page and in his Inbox. He taps **I'm in**, and now you'll know someone in the room.
 
 ## Friend groups (paid)

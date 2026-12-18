@@ -66,6 +66,8 @@ Three ways in. Same plan, same price.
 
 Payments are processed by Stripe, and your receipt comes from Stripe. Sales tax is added at checkout where it applies.
 
+If you came to upgrade from Add event, Similar events, or the Public pick, the pricing page says which one, and after you pay the thank-you page has a button back to where you were: **Back to adding an event**, **Back to the event**, or **Back to Profile visibility**. Picking Public never publishes you on its own. You just land on the setting.
+
 Once you've paid, you land on a page that says you're in. Confirming usually takes a few seconds. If it says it can't find the purchase, give it a minute and reload. Nothing is lost.
 
 ## Refunds
