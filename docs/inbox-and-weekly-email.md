@@ -13,7 +13,8 @@ Invites, follow requests, and anything else that needs you. Click **Inbox** at t
 - **Notifications**: what happened with your people. For example:
   - "Stephen followed you," with a **Follow back** button. Follow back and you're friends.
   - "You and Stephen are now friends."
-  - "Stephen joined through your invite link," with **Review request** if you haven't answered yet.
+  - Everyone who makes an account from your invite link shows up here by name, whatever they answer, each with a **Block** button. Stephen might read "joined through your invite link" (with **Review request** if you haven't answered yet), "sent you a follow request through your invite link," "made an account from your invite link · said No thanks," "made an account from your invite link · no follow request came through," or "made an account from your invite link · hasn't answered yet." Only a yes has a follow request to answer. An anonymous account shows its name only.
+  - More than 3 people make accounts from your link within an hour? They share one row: "5 people made accounts from your invite link." Click **See who** to see each one's name, what they answered, and a **Block** button.
   - Follow requests from someone who joined from an event link name that event: "Joined through your invite link to Tuesday Trivia." A plain invite link names none.
   - "Stephen asked to follow you · You approved it Dec 12, 5:46pm." A follow request you approved stays here as a record, already read, so it never adds to your count. Your AI sees the same line in your Inbox. A request you declined leaves nothing behind. The line goes away if Stephen unfollows, you block him, or his account is deleted.
   - "Stephen used your invite and is going to Tuesday Trivia."
@@ -48,7 +49,7 @@ RSVP w/ me will never ask for your Google password.
 
 ## Activity emails
 
-One more email setting: **Activity emails** sends you a note when someone creates an account from your invite, whether that's your invite link or an email invite. Something like "Stephen joined RSVP w/ me from your invite." That's the only Activity email. No emails about events.
+One more email setting: **Activity emails** sends you a note when someone creates an account from your invite, whether that's your invite link or an email invite. Something like "Stephen joined RSVP w/ me from your invite." For your invite link, it arrives when the account is made, whatever they answer. That's the only Activity email. No emails about events.
 
 It's on by default. Turn it off in Settings → Calendar & email, or with the link at the bottom of the email itself. That link turns off Activity emails only. Your weekly email keeps coming.
 
