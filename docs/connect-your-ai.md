@@ -144,9 +144,10 @@ If a friend sent you their invite link, give it to your AI when you sign up. You
 
 - **New account:** yes sends that friend a follow request. If they'd already approved you, you follow them right away.
 - **Account you already have:** you're offered the ordinary **Follow**.
-- **Anonymous account:** your AI tells you "You're anonymous. Following shows your name to (your friend)," and "To stay hidden, say no." If you're new and pick Anonymous, your AI tells you "You're anonymous. A follow request shows your name to (your friend)," and "To stay hidden, say no." The Anonymous choice itself says "Only mutual friends, and people you follow or ask to follow, see your name."
+- **New account:** your AI tells you "(Your friend) will see that you made an account from their link, whatever you answer."
+- **Anonymous account:** your AI tells you "You're anonymous. Following shows your name to (your friend)," and "To stay hidden, say no." If you're new and pick Anonymous, your AI tells you "You're anonymous. (Your friend) sees your name only — no @handle, photo or bio — whatever you answer." The Anonymous choice itself says "Only mutual friends, and people you follow or ask to follow, see your name."
 - **Free account:** your AI tells you the follow counts toward the 3 people you can follow.
-- **No:** nothing happens. Nothing is sent to your friend.
+- **No:** no follow request goes out. Your friend still sees that you made an account from their link.
 
 If you said yes and the request couldn't go out (the invite isn't available anymore, the link is taking a breather, a limit), your AI tells you in one line.
 

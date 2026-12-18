@@ -6,7 +6,7 @@ Two kinds of invites: your invite link brings someone new to RSVP w/ me, and an 
 
 Find **Invite your friends** on My events or in Settings → Privacy & people. It's tucked away, so click it to open. Click **Create your invite link**, then copy it and send it however you like. A text, a Slack DM, the bottom of an email. Whatever works.
 
-- When someone joins through your link, we let you know so you can make them a friend. If you want. Every join is a follow request you approve.
+- When someone makes an account from your link, we let you know in your Inbox, whatever they answer: yes, No thanks, or no answer at all. With Activity emails on, you get one email too. Each one has a **Block** button, so someone you don't want around can't use your link to get in quietly. If they say yes, it's a follow request you approve. They're told up front that you'll see they made an account from your link.
 - On a free account, someone new who joins through your link doesn't count toward the 3 people either of you can follow.
 - Your link doesn't expire. It works until you pause it or get a fresh one.
 - Up to 100 people can join through it a day. After that it reopens at midnight.
