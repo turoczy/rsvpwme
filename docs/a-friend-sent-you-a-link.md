@@ -27,6 +27,8 @@ Next you'll see "Follow Sam?" Tap **Send follow request**.
 
 Once Sam approves it and follows you back, you're friends. That's what lets you see each other's plans. Nobody is added to anyone's list without saying yes. If Sam doesn't get to it within 14 days, the request expires.
 
+Joined from an event? That event's page says "Your request is with @sam. Once they say yes, you'll see where they're headed." Until the event is over, it adds: "While you wait, Like this event to keep it on your list. A Like doesn't commit you to anything." The note goes away once Sam answers.
+
 **No thanks** is fine too. You still get an account. Sam just isn't sent anything.
 
 Already on RSVP w/ me? You'll see "You're already on RSVP w/ me" and a **Follow** button instead.

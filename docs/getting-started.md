@@ -12,6 +12,8 @@ Go to [rsvpw.me](https://rsvpw.me) and sign in with Google. That's the only way 
 
 The first time, we ask one question: how visible would you like to be? You pick one of three cards: **I'll remain anonymous**, **I'll take private** (the one we recommend) or **Make my account public**. Public is part of a paid account. On a free account, picking it saves you as Private and takes you to the upgrade page. No wrong answers, and you can switch whenever. [Your profile and privacy](profile-and-privacy.md) explains each one.
 
+Tapped the heart or **Going** on an event while signed out? Sign in from the box that comes up, and you land back on that event. A Like is saved for you, and a toast says **Saved to My events.** with **Undo**. If it's your first Like, the toast also has **Open My events**. Tap the **×** to keep browsing. Going is different: we never set it for you. You'll see "You're signed in. Mark yourself Going?" with a **Going** button, and nothing happens until you tap it. Signing in from About, Cities, Pricing, Privacy, or Terms brings you back to that page too.
+
 The weekly email is on unless you uncheck it. It lands Sunday night: your week ahead, plus what your friends picked. More in [Your Inbox and the weekly email](inbox-and-weekly-email.md).
 
 ## Finding your way around
